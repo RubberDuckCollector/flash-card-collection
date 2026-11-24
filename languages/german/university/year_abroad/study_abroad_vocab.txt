@@ -145,3 +145,49 @@ the German Studies|die Germanistik
 the English Studies|die Anglistik
 the eastern European/Slavik Studies|die Slavistik
 to stay the night/overnight|übernachten
+to take part (separable verb) (starts with t-)|teilnehmen
+to save (e.g. on a computer) (starts with s-)|speichern
+to clear, delete (e.g. on a computer) (starts with lowercase L-)|löschen
+the participant (starts with t-)|der Teilnehmer, die Teilnehmerin(nen)
+the replacement (prefix) (starts with e-)|ersatz-
+to keep free (separable verb)|freihalten
+the handout (worksheet in class)|das Handout(s)
+(not at all), (the best/worst ... ever), (acutally not at all) (starts with ü-)|überhaupt
+the board game|das Brettspiel
+available (starts with v-)|verfügbar
+to confirm (starts with b-)|bestätigen
+to link, connect (starts with v-)|verbinden
+to work out well (starts with k-)|klappen
+to pronounce (starts with a-) (separable verb)|aussprechen
+the pronunciation (starts with A-)|die Aussprache
+the language of instruction|die Unterrichtssprache
+to summarise (starts with z-)|zusammenfassen
+the summary (starts with z-)|die Zusammenfassung(en)
+the overview|der Überblick
+the content, the contents (starts with I-)|der Inhalt
+all in all; in total|insgesamt
+the timeframe|der Zeitraum
+Is everything sorted? / Got everything sorted?|Alles geklappt?
+the rail replacement busses (sing.)|der Schienenersatzverkehr
+the river Main|der Main
+the river Danube|die Donau
+in the search of ...|im Besuch auf ...
+the river Rhine|der Rhein
+almost (starts with q-)|quasi
+either: "either ... or ..."|entweder ... oder ...
+the [general term for roadworks, a new build, construction site, etc.]|die Baustelle(n)
+to watch; to monitor, to keep an eye on, to keep tabs on (starts with b-)|beobachten
+it's about ... (has "um")|es geht um ...
+Out of sight, out of mind|Aus den Augen, aus dem Sinn
+the means of communication|das Kommunikationsmittel
+the row (of a table) (starts with S-)|die Spalte(n)
+the proportion (in %) (starts with A-)|der Anteil
+As much ... as ... (phrase starts with S-)|Sowohl ... als auch ...
+to add (morphologically: make·whole) (starts with e-)|ergänzen
+to have something to do with ...|etwas zu tun mit ... haben
+to express (starts with a-) (separable verb)|ausdrücken
+to raise your hand (to ask a question) (starts with m-) (reflexive)|sich melden
+to disagree (starts with w-)|widersprechen
+to doubt (starts with z-)|to doubt
+to back up your argument (starts with b-)|begründen
+to conentrate (reflexive)|sich konzentrieren
