@@ -1,52 +1,54 @@
-Германия
-Англия
-Франция
-говорить говорю, говоришь, ... говорят
-по-русски
-по-немецки
-по-английски
-к сожалению
-в
-адрес
-номер
-Италия
-Турция
-Голландия
-Испания
-Швеция
-Дания
-Австрия
-Португалия
-Финляндия
-Япония
-Тунис
-Париж
-Рим
-Вена
-конечно
-ещё
-отлично
-свободно
-сейчас
-здесь
-так
-Посмотри!
-фотография
-город
-север
-на
-фестиваль
-джазовая музыка
-экскурсия
-опять
-гостиница
-аэропорт
-скоро
-мой
-самолёт
-Мне пора.
-Не может быть!
-жить живу, живёт, ... живут
+Deutschland|Германия
+England|Англия
+Frankreich|Франция
+sprechen|говорить говорю, говоришь, ... говорят
+(auf) Russisch|по-русски
+(auf) Deutsch|по-немецки
+(auf) Englisch|по-английски
+(auf) Spanisch|по-испански
+leider|к сожалению
+in (+ Präp.)|в
+die Adresse|адрес
+die Nummer|номер
+Italien|Италия
+Türkei|Турция
+Holland|Голландия
+Spanien|Испания
+Norwegen|Норвегия
+Schweden|Швеция
+Dänemark|Дания
+Österreich|Австрия
+Portugal|Португалия
+Finnland|Финляндия
+Japan|Япония
+Tunesien|Тунис
+Paris|Париж
+Rom|Рим
+Wien|Вена
+natürlich, selbstverständlich|конечно
+noch|ещё
+ausgezeichnet|отлично
+frei, fließend|свободно
+jetzt, gerade|сейчас
+hier|здесь
+so|так
+Schau!|Посмотри!
+das Foto|фотография
+die Stadt|город
+der Norden|север
+auf, in (+ Präp)|на
+das Festival (m.)|фестиваль
+die Jazzmusik|джазовая музыка
+die Exkursion, der Ausflug|экскурсия
+wieder|опять
+das Hotel|гостиница
+der Flughafen|аэропорт
+bald|скоро
+mein|мой
+das Flugzeug|самолёт
+Es ist (wird) Zeit für mich. Ich muss los.|Мне пора.
+Das kann nicht (wahr) sein! Das gibt's doch nicht!|Не может быть!
+leben, wohnen|жить живу, живёт, ... живут
 eins|один
 zwei|два
 drei|три
@@ -67,43 +69,42 @@ siebzehn|семнадцать
 achtzehn|восемнадцать
 neunzehn|девятнадцать
 zwanzig|двадцать
-Какой у тебя / у вас номер телефона?
-мобильник
-улица
-дом
-квартира
-сюрприз
-До встречи!
-Алло!
-здорово
-Давай встретимся!
-фитнес
-бар
-кондицтонер
-конференц-зал
-трансфер
-бесплатный
-Интернет
-сра-услуга
-парковка
-важно
-карта гостя
-фамилия
-имя
-дата
-подпись
-порт
-джаз
-монах
-море
-отец
-монастырь
-остров
-архипелаг
-дельфин
-архитектура
-всё
-дерево
-церковь
-река
-музыкант
+Welche Telefonnummer hast du / haben Sie?|Какой у тебя / у вас номер телефона?
+das Mobiltelefon (ugs.)|мобильник
+die Straße|улица
+das Haus|дом
+die Wohnung|квартира
+die Überraschung|сюрприз
+Bis bald!|До встречи!
+Hallo! (Begrüßung am Telefon)|Алло!
+super, toll (mit з- am Anfang)|здорово
+wörtl.: Lass uns treffen / Treffen wir uns doch!|Давай встретимся!
+die Fitness|фитнес
+die Bar|бар
+die Klimaanlage|кондицтонер
+der Konferenzraum|конференц-зал
+der Transfer|трансфер
+das kostenlose Internet|бесплатный Интернет
+das Spa-Angebot|сра-услуга
+der Parkplatz|парковка
+wichtig|важно
+das (Hotel-) Formular für den Gast|карта гостя
+der Nachname|фамилия
+der Vorname|имя
+das Datum|дата
+die Unterschrift|подпись
+der Hafen|порт
+der Jazz|джаз
+der Mönch|монах
+das Meer|море
+der Vater|отец
+das Kloster (m.)|монастырь
+die Insel|остров
+die Inselgruppe|архипелаг
+der Delfin|дельфин
+die Architektur|архитектура
+alles|всё
+hier: das Holz|дерево
+die Kirche (f.)|церковь
+der Fluss|река
+der Musiker, die Musikin|музыкант
