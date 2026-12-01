@@ -59,7 +59,7 @@ sieben|семь
 acht|восемь
 neun|девять
 zehn|десять
-elf|одиннодцать
+elf|одиннадцать
 zwölf|двенадцать
 dreizehn|тринадцать
 vierzehn|четырнадцать
@@ -81,7 +81,7 @@ super, toll (mit з- am Anfang)|здорово
 wörtl.: Lass uns treffen / Treffen wir uns doch!|Давай встретимся!
 die Fitness|фитнес
 die Bar|бар
-die Klimaanlage|кондицтонер
+die Klimaanlage|кондиционер
 der Konferenzraum|конференц-зал
 der Transfer|трансфер
 das kostenlose Internet|бесплатный Интернет
