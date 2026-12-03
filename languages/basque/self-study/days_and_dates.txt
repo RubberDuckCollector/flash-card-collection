@@ -1,0 +1,30 @@
+la semana|astea
+el día|eguna
+el mes|hilabetea
+el año|urtea
+el año académico|ikasturtea
+lunes|astelehena
+martes|asteartea
+miércoles|asteazkena
+jueves|osteguna
+viernes|ostirala
+sábado|larunbata
+domingo|igandea
+primavera|udaberri
+verano|uda
+otoño|udazken
+invierno|negu
+la estación|urtaro
+enero|urtarril
+febrero|otsail
+marzo|martxo
+abril|apiril
+mayo|maiatz
+junio|ekain
+julio|uztail
+agosto|abutzu
+sepitembre|irail
+octubre|urri
+noviembre|azaro
+diciembre|abendu
+el calendario|egutegia

@@ -1,0 +1,9 @@
+el avión|hegazkina
+el coche|autoa
+el autobús|autobusa
+la bicicleta|bizikleta
+el tren|trena
+a pie|oinez
+el tren de alta velocidad|abidura handiko trena
+la estación; la parada|geltokia
+en ~ (medio de transporte)|~ez
