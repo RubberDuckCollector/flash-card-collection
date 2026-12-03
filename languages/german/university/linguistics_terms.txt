@@ -6,3 +6,4 @@ the word stress|der Wortakzent
 the vowel chart, vowel diagram|das Vokaltrapez
 voiced|stimmhaft
 voicless, unvoiced|stimmlos
+loose (starts with lowercase L-)|locker
