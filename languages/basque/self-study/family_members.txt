@@ -16,3 +16,4 @@ gato|katua
 perro|txakurra
 pez|arraina
 pájaro|txoria
+con ~ (alguien, algo, etc.)|~kin
