@@ -1,49 +1,45 @@
 aburrido, aburrida|aspergarria
-alto, alta|altua
-bajo, baja|baxua
-barato|merkea
+alto, alta|altu
+bajo, baja|baxu
+barato|merke
 bastante|nahiko
 bonito, bonita|polita
-caliente|beroa
-caro|garestia
-corto, corta (de longitud)|motza
-corto, corta, breve (de duración)|laburra
-difícil|zaila
-divertido, divertida|dibertigarria
+caliente|bero
+caro|garesti
+corto, corta (de longitud)|motz
+corto, corta, breve (de duración)|labur
+difícil|zail
+divertido, divertida|dibertigarri
 el dormitorio, la habitación|logela
 el sitio|lekua
 el tren de alta/gran velocidad|abiadura handiko trena
-erraza|fácil
-estrecho, estrecha|estua
-feo, fea|itsusia
-frío, fría|hotza
-gracioso, graciosa|barregarria
-grande|handia
-inteligente|azkarra
-interesante|interesgarria
+fácil|erraz
+estrecho, estrecha|estu
+feo, fea|itsusi
+frío, fría|hotz
+gracioso, graciosa|barregarri
+grande|handi
+inteligente; rápido|azkar
+interesante|interesgarri
 la edad|adina
 la personalidad|nortasuna
-largo, larga|luzea
-lento|motela
-limpio, limpia|garbia
-nuevo; la(s) noticia(s)|berria
-pequeño, pequeña|txikia
-sucio, sucia|zikina
+largo, larga|luze
+lento|motel
+limpio, limpia|garbi
+nuevo; reciente; la(s) noticia(s)|berri
+pequeño, pequeña|txiki
+sucio, sucia|zikin
 un poco|pixka bat
-viejo, vieja|zaharra
+viejo, vieja|zahar
 ¿Cómo es?|Nolakoa da?
 ¿Cómo son?|Nolakoak dira?
-cómodo|erosoa
-incómodo|deserosoa
+cómodo|eroso
+incómodo|deseroso
 la cama|ohea
 la sofa|sofa
-viajar|bidaiatu
-leer|irakurri
-caminar|ibili
-correr|korrika egin
 tranquilo, tranquila|lasaigarria
-estudiar|ikasi
-trabajar|lan egin
 necesario, necesaria|beharrezkoa/k
-importante|beharrezkoa
-popular|famatua
+importante|beharrezko
+popular; famoso|famatu
+bien|ongi
+mal|gaizki
