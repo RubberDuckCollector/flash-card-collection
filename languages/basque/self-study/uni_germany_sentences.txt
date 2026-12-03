@@ -11,6 +11,7 @@ No se puede olvidar las fechas límites.|Ezin dira epeak ahaztu.
 No se puede|Ezin da
 Para graduarse, es obligatorio hacer los exámenes|Graduatzeko, beharrezkoa da klaseetara joatea
 asistir, ir|joan
+el aula|gela
 cenar|afaldu
 comida|janari
 comprar|erosi
@@ -31,3 +32,7 @@ No puedes olvidar los libros.|Ezin dituzu liburuak ahatzu.
 usar|erabili
 Está prohibido usar el móvil.|Mobila erabiltzea debekatuta dago.
 la prueba|azterketa
+en ~ (medio de transporte)|~ez
+la cocina|sukaldea
+la prueba|froga
+el trabajo|lana
