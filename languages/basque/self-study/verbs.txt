@@ -1,26 +1,70 @@
-ser|izan
-estar|egon
-vivir|bizi
-comer|jan
-beber|edan
+ser (aux.) (izan)|izan
+estar (aux.) (izan)|egon
+vivir (aux.) (izan)|bizi
+comer (aux.) (eduki)|jan
+beber (aux.) (eduki)|edan
 jugar|jokatu
-estudiar|ikasi
-leer|irakurri
+aprender; estudiar (aux.) (eduki)|ikasi
+leer (aux.) (eduki)|irakurri
 pensar|pentsatu
 creer|sinestu
-ir|joan
-venir|etorri
-comprar|erosi
-dar|eman
-escribir|idatzi
-hablar|hitz egin
-dormir|lo egin
-hacer|egin
-despertarse|esnatu
-levantarse|altxatu
-limpiar(se)|garbitu
+ir (aux.) (izan)|joan
+venir (aux.) (izan)|etorri
+llegar (aux.) (izan)|iritsi
+salir (aux.) (izan, eduki)|atera
+entrar (aux.) (izan, eduki)|sartu
+volver (aux.) (izan, eduki)|itzuli
+andar (aux.) (izan)|ibili
+sentarse (aux.) (izan) (starts with e-)|eseri
+tumbarse (aux.) (izan) (starts with e-)|etzan
+caerse (aux.) (izan) (starts with e-)|erori
+nacer (aux.) (izan)|jaio
+morir (aux.) (izan, eduki)|hil
+quedarse (aux.) (izan)|geratu
+pararse (aux.) (izan)|gelditu
+empezar (aux.) (izan, eduki)|hasi
+terminar (aux.) (izan, eduki)|bukatu
+aparecer (aux.) (izan)|agertu
+desaparecer (aux.) (izan)|desagertu
+casarse (aux.) (izan)|ezkondu
+enfadarse (aux.) (izan)|haserretu
+alegrarse (aux.) (izan)|poztu
+cansarse (aux.) (izan)|nekatu
+enfermar, ponerse enfermo, enferma (aux.) (izan)|gaixotu
+andar tarde (aux.) (izan)|berandu ibili
+comprar (aux.) (eduki)|erosi
+dar (aux.) (eduki)|eman
+escribir (aux.) (eduki)|idatzi
+hablar (aux.) (eduki)|hitz egin
+dormir (aux.) (eduki)|lo egin
+hacer (aux.) (eduki)|egin
+despertarse (aux.) (izan, eduki)|esnatu
+levantarse (aux.) (izan) (starts with a-)|altxatu
+levantarse (aux.) (izan) (starts with j-)|jaiki
+limpiar(se) (aux.) (eduki)|garbitu
 caminar|ibili
-correr|korrika egin
+correr (aux.) (eduki)|korrika egin
 trabajar|lan egin
-viajar|bidaiatu
-caminar|ibili
+viajar (aux.) (eduki)|bidaiatu
+caminar (aux.) (izan)|ibili
+marca del futuro (con auxiliar en el presente)|~ko, ~go
+marca del geurundio (con la forma nominalizada del verbo)|ari
+tener (aux. de verbos) (aux.) (eduki)|eduki
+tener (posesivo) (aux.) (eduki)|ukan
+decir (aux.) (eduki)|esan
+ver (aux.) (eduki)|ikusi
+oír (aux.) (eduki)|entzun
+vender (aux.) (eduki)|saldu
+coger, tomar (aux.) (eduki)|hartu
+dejar (aux.) (eduki)|utzi
+traer (aux.) (eduki)|ekarri
+llevar (aux.) (eduki)|eraman
+abrir (aux.) (izan, eduki)|ireki
+cerrar (aux.) (izan, eduki)|itxi
+enseñar (aux.) (eduki)|irakatsi
+entender (aux.) (eduki)|ulertu
+conocer (aux.) (eduki)|ezagutu
+buscar (aux.) (eduki)|bilatu
+encontrar (aux.) (eduki)|aurkitu
+perder (aux.) (eduki)|galdu
+usar (aux.) (eduki)|erabili
