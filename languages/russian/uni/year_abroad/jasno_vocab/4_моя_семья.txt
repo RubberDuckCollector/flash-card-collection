@@ -1,0 +1,113 @@
+* der Vater|отец
+* die Mutter|мать
+* der Sohn|сын
+* die Tochter|дочь
+* die Großmutter, Oma|бабушка
+* der Großvater, Opa|дедушка
+* der Enkel|внук
+* er heißt ...|его зовут ...
+* sie heißt ...|её зовут ...
+* arbeiten|работать работаю, работаешь, ... работают
+* der Rentner|пенсионер
+* die Eltern (Pl.)|родители
+* der Ehemann|муж
+* die Ehefrau|жена
+* die (kleine) Tochter|дочка
+* der Bruder|брат
+* die Schwester|сестра
+* die Enkelin|внучка
+* der Freund|друг
+* die Freundin|подруга
+* die Freunde (Pl. von "Freund")|друзья
+die Moskauerin|москвичка
+* nicht weit (entfernt) von ..., in der Nähe von ...|недалеко от чего?
+* die U-Bahn-Station, die Metrostation|станция метро
+* mein, meine (Sg.)|мой, моя
+* meine (Pl.)|мои
+* unser, unsere (Sg.)|наш, наша
+* unsere (Pl.)|наши
+* alle|все
+* zusammen, gemeinsam|вместе
+eine Familie, die in Eintracht lebt|дружная семья
+* der Papa, der Vater|папа
+* sie heißen ... (Pl.)|их зовут
+* Sie haben... / Ihr habt ...|у вас есть ...
+* schon lange (zeitlich)|уже давно
+* von Beruf, beruflich|по профессии
+* der Arzt, die Ärztin|врач
+* wir haben ...|у нас есть ...
+* er hat ...|у него есть ...
+* eine eigene Familie|своя семья
+* sie haben|у них есть ...
+* die Katze|кошка
+* nun, jetzt|теперь
+* ich habe ...|у меня есть ...
+die Bank|банк
+* hier: allein|один
+* weit / fern von|далеко от чего?
+* ich habe kein (keine, keinen) ...|у меня нет кого? / чего?
+* der Vatersname|отчество
+* du hast ...|у тебя есть ...
+* sie hat ...|у неё есть ...
+* zwei Kinder|двое детей
+* (das) bedeutet|значит
+* drei Kinder|трое детей
+wörtl.: Wie viele Sommer, wie viele Winter! (Ausruf, wenn man jmdn. lange nicht gesehen hat)|Сколько лет, сколько зим!
+* machen, tun|делать делаю, делаешь, ... делают
+* das Krankenhaus|больница
+* die Hausfrau|домохозяйка
+* zu Hause|дома
+* der Fotograf, die Fotografin|фотограф
+* viel|много
+* wissen, kennen|знать знаю, знаешь, ... знают
+* Wer hat ...?|у кого есть ...?
+* der Student|студент
+* die Studentin|студентка
+* der Diplomat|дипломат
+* die Schauspielerin|актриса
+* die Flugbegleiterin|стюардесса
+* der Buchhalter / die Buchhalterin|бухгалтер
+* der Schüler|школьник
+* die Schülerin|школьница
+wörtl.: Ökonom (Volkswirt(in), Betriebswirt(in), Kaufmann / Kauffrau etc.)|экономист
+der Taxifahrer|таксист
+die Taxifahrerin|таксистка
+* der Lehrer|учитель
+* die Lehrerin|учительница
+* die Rentnerin|пенсионерка
+* der Verkäufer|продавец
+* die Verkäuferin|продавщица
+* der Hochschullehrer|преподаватель
+* die Hochschullehrerin|преподавательница
+der IT-Fachmann, Computerfachmann|IT-специалист
+* die Botschaft|посольство
+* die Fabrik, das Werk, der Betrieb|завод
+die Fabrik|фабрика
+der Partner, die Partnerin, hier: Geschäftspartner(in)|партнёр
+Ich freue mich sehr, Sie (sich, euch) kennenzulernen.|Очень рад познакомиться
+Guten Abend!|Добрый вечер!
+Ich freue mich, Sie (euch) zu sehen.|Рад вас видеть.
+Es geht gut (voran).|Дела идут хорошо.
+der Kollege, die Kollegin|коллега
+der Mitarbeiter|сотрудник
+die Mitarbeiterin|сотрудница
+wunderbar|прекрасно
+Danke für das Kompliment!|Спасибо за комплимент!
+der Übersetzer, der Dolmetscher|переводчик
+die Übersetzerin, die Dolmetscherin|переводчица
+der Techniker|техник
+der Experte, die Expertin; Sachverständige(r), Gutachter(in)|эксперт
+Agent(in); Vertreter(in)|агент
+der Finanzfachmann, die Finanzfachfrau|финансист
+Makler(in), Geschäftsvermittler(in)|риелтор
+Promoter(in)|промоутер
+Zentrum für Raketen und Raumfahrt|Ракетно-космический центр
+das Flugzeugwerk [aircraft factory]|авиационный завод
+das Hüttenwerk [metallurgical plant]|металлургический завод
+das Automobilwerk|автомобильный завод
+das Automobil, das Auto|автомобиль
+das Business, das Geschäft|бизнес
+die Finanzen|финансы
+das Bürogebäude|офисный центр
+die Gitarre|гитара
+nonstop|нон-стоп
