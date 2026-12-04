@@ -1,15 +1,15 @@
-Deutschland|Германия
-England|Англия
-Frankreich|Франция
-sprechen|говорить говорю, говоришь, ... говорят
-(auf) Russisch|по-русски
-(auf) Deutsch|по-немецки
-(auf) Englisch|по-английски
-(auf) Spanisch|по-испански
-leider|к сожалению
-in (+ Präp.)|в
-die Adresse|адрес
-die Nummer|номер
+* Deutschland|Германия
+* England|Англия
+* Frankreich|Франция
+* sprechen|говорить говорю, говоришь, ... говорят
+* (auf) Russisch|по-русски
+* (auf) Deutsch|по-немецки
+* (auf) Englisch|по-английски
+* (auf) Spanisch|по-испански
+* leider|к сожалению
+* in (+ Präp.)|в
+* die Adresse|адрес
+* die Nummer|номер
 Italien|Италия
 Türkei|Турция
 Holland|Голландия
@@ -17,7 +17,7 @@ Spanien|Испания
 Norwegen|Норвегия
 Schweden|Швеция
 Dänemark|Дания
-Österreich|Австрия
+* Österreich|Австрия
 Portugal|Португалия
 Finnland|Финляндия
 Japan|Япония
@@ -25,60 +25,60 @@ Tunesien|Тунис
 Paris|Париж
 Rom|Рим
 Wien|Вена
-natürlich, selbstverständlich|конечно
-noch|ещё
-ausgezeichnet|отлично
-frei, fließend|свободно
-jetzt, gerade|сейчас
-hier|здесь
+* natürlich, selbstverständlich|конечно
+* noch|ещё
+* ausgezeichnet|отлично
+* frei, fließend|свободно
+* jetzt, gerade|сейчас
+* hier|здесь
 so|так
 Schau!|Посмотри!
-das Foto|фотография
-die Stadt|город
-der Norden|север
-auf, in (+ Präp)|на
+* das Foto|фотография
+* die Stadt|город
+* der Norden|север
+* auf, in (+ Präp)|на
 das Festival (m.)|фестиваль
 die Jazzmusik|джазовая музыка
 die Exkursion, der Ausflug|экскурсия
 wieder|опять
-das Hotel|гостиница
-der Flughafen|аэропорт
-bald|скоро
+* das Hotel|гостиница
+* der Flughafen|аэропорт
+* bald|скоро
 mein|мой
-das Flugzeug|самолёт
+* das Flugzeug|самолёт
 Es ist (wird) Zeit für mich. Ich muss los.|Мне пора.
-Das kann nicht (wahr) sein! Das gibt's doch nicht!|Не может быть!
-leben, wohnen|жить живу, живёт, ... живут
-eins|один
-zwei|два
-drei|три
-vier|четыре
-fünf|пять
-sechs|шесть
-sieben|семь
-acht|восемь
-neun|девять
-zehn|десять
-elf|одиннадцать
-zwölf|двенадцать
-dreizehn|тринадцать
-vierzehn|четырнадцать
-fünfzehn|пятнадцать
-sechszehn|шестнадцать
-siebzehn|семнадцать
-achtzehn|восемнадцать
-neunzehn|девятнадцать
-zwanzig|двадцать
-Welche Telefonnummer hast du / haben Sie?|Какой у тебя / у вас номер телефона?
+* Das kann nicht (wahr) sein! Das gibt's doch nicht!|Не может быть!
+* leben, wohnen|жить живу, живёт, ... живут
+* eins|один
+* zwei|два
+* drei|три
+* vier|четыре
+* fünf|пять
+* sechs|шесть
+* sieben|семь
+* acht|восемь
+* neun|девять
+* zehn|десять
+* elf|одиннадцать
+* zwölf|двенадцать
+* dreizehn|тринадцать
+* vierzehn|четырнадцать
+* fünfzehn|пятнадцать
+* sechszehn|шестнадцать
+* siebzehn|семнадцать
+* achtzehn|восемнадцать
+* neunzehn|девятнадцать
+* zwanzig|двадцать
+* Welche Telefonnummer hast du / haben Sie?|Какой у тебя / у вас номер телефона?
 das Mobiltelefon (ugs.)|мобильник
-die Straße|улица
-das Haus|дом
-die Wohnung|квартира
+* die Straße|улица
+* das Haus|дом
+* die Wohnung|квартира
 die Überraschung|сюрприз
 Bis bald!|До встречи!
-Hallo! (Begrüßung am Telefon)|Алло!
+* Hallo! (Begrüßung am Telefon)|Алло!
 super, toll (mit з- am Anfang)|здорово
-wörtl.: Lass uns treffen / Treffen wir uns doch!|Давай встретимся!
+* wörtl.: Lass uns treffen / Treffen wir uns doch!|Давай встретимся!
 die Fitness|фитнес
 die Bar|бар
 die Klimaanlage|кондиционер
