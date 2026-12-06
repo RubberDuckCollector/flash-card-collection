@@ -1,0 +1,10 @@
+* eins|один
+* zwei|два
+* drei|три
+* vier|четыре
+* fünf|пять
+* sechs|шесть
+* sieben|семь
+* acht|восемь
+* neun|девять
+* zehn|десять
