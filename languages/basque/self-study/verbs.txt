@@ -15,9 +15,9 @@ salir (aux.) (izan, eduki)|atera
 entrar (aux.) (izan, eduki)|sartu
 volver (aux.) (izan, eduki)|itzuli
 andar (aux.) (izan)|ibili
-sentarse (aux.) (izan) (starts with e-)|eseri
-tumbarse (aux.) (izan) (starts with e-)|etzan
-caerse (aux.) (izan) (starts with e-)|erori
+sentarse (aux.) (izan) (empieza con e-)|eseri
+tumbarse (aux.) (izan) (empieza con e-)|etzan
+caerse (aux.) (izan) (empieza con e-)|erori
 nacer (aux.) (izan)|jaio
 morir (aux.) (izan, eduki)|hil
 quedarse (aux.) (izan)|geratu
@@ -39,8 +39,8 @@ hablar (aux.) (eduki)|hitz egin
 dormir (aux.) (eduki)|lo egin
 hacer (aux.) (eduki)|egin
 despertarse (aux.) (izan, eduki)|esnatu
-levantarse (aux.) (izan) (starts with a-)|altxatu
-levantarse (aux.) (izan) (starts with j-)|jaiki
+levantarse (aux.) (izan) (empieza con a-)|altxatu
+levantarse (aux.) (izan) (empieza con j-)|jaiki
 limpiar(se) (aux.) (eduki)|garbitu
 caminar|ibili
 correr (aux.) (eduki)|korrika egin

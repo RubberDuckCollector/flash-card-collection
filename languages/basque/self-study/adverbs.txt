@@ -23,7 +23,7 @@ encima de|[~en] gainean
 anteayer|herenegun
 ayer|atzo
 hoy|gaur
-mañana (starts with b-)|bihar
+mañana (empieza con b-)|bihar
 el día |etzi
 ahora mismo|oraintxe bertan
 después|gero
@@ -31,5 +31,5 @@ antes|lehen
 tiempo del día (e.g. a las ocho, etc.)|~tan
 bien|ongi
 mal|gaizki
-mañana (starts with g-)|goiz
+mañana (empieza con g-)|goiz
 frecuentemente|sarritan

@@ -1,5 +1,5 @@
-Es obligatorio (starts with b-)|beharrezkoa
-Es obligatorio (starts with d-)|derrigorrezkoa
+Es obligatorio (empieza con b-)|beharrezkoa
+Es obligatorio (empieza con d-)|derrigorrezkoa
 Está prohibido|Debekatuta dago
 Hay que asistir a las clases.|Klaseetara joan behar da.
 Hay que comparar los billetes/las entradas.|Tiketak erosi behar dira.
