@@ -29,8 +29,8 @@ Wien|Вена
 * noch|ещё
 * ausgezeichnet|отлично
 * frei, fließend|свободно
-* jetzt, gerade|сейчас
-* hier|здесь
+* jetzt, gerade (mit с- am Anfang)|сейчас
+* hier (mit з- am Anfang)|здесь
 so|так
 Schau!|Посмотри!
 * das Foto|фотография
@@ -95,7 +95,7 @@ das Datum|дата
 die Unterschrift|подпись
 der Hafen|порт
 der Jazz|джаз
-der Mönch|монах
+der Mönch [friar, monk]|монах
 das Meer|море
 der Vater|отец
 das Kloster (m.)|монастырь
