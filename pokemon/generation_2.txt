@@ -89,7 +89,7 @@
 240 (Fire)|Magby
 241 (Normal)|Miltank
 242 (Normal)|Blissey
-243 Electric|Raikou
+243 (Electric)|Raikou
 244 (Fire)|Entei
 245 (Water)|Suicune
 246 (Rock Ground)|Larvitar

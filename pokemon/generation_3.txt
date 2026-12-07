@@ -111,7 +111,7 @@
 362 (Ice)|Glalie
 363 (Ice Water)|Spheal
 364 (Ice Water)|Sealeo
-365 Ice Water|Walrein
+365 (Ice Water)|Walrein
 366 (Water)|Clamperl
 367 (Water)|Huntail
 368 (Water)|Gorebyss

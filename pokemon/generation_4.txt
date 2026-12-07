@@ -40,7 +40,7 @@
 426 (Ghost Flying)|Drifblim
 427 (Normal)|Buneary
 428 (Normal)|Lopunny
-429 Ghost|Mismagius
+429 (Ghost)|Mismagius
 430 (Dark Flying)|Honchkrow
 431 (Normal)|Glameow
 432 (Normal)|Purugly
@@ -50,7 +50,7 @@
 436 (Steel Psychic)|Bronzor
 437 (Steel Psychic)|Bronzong
 438 (Rock)|Bonsly
-439 Jr. (Psychic Fairy)|Mime
+439 (Psychic Fairy)|Mime Jr.
 440 (Normal)|Happiny
 441 (Normal Flying)|Chatot
 442 (Ghost Dark)|Spiritomb
@@ -78,7 +78,7 @@
 464 (Ground Rock)|Rhyperior
 465 (Grass)|Tangrowth
 466 (Electric|Electivire
-467) (Fire)|Magmortar
+467 (Fire)|Magmortar
 468 (Fairy Flying)|Togekiss
 469 (Bug Flying)|Yanmega
 470 (Grass)|Leafeon
