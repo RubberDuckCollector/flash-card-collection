@@ -119,7 +119,7 @@
 119 (Water)|Seaking
 120 (Water)|Staryu
 121 (Water Psychic)|Starmie
-122 Mime (Psychic Fairy)|Mr.
+122 (Psychic Fairy)|Mr. Mime
 123 (Bug Flying)|Scyther
 124 (Ice Psychic)|Jynx
 125 (Electric)|Electabuzz
