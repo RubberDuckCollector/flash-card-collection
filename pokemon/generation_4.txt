@@ -1,107 +1,107 @@
-387|Turtwig (Grass)
-388|Grotle (Grass)
-389|Torterra (Grass Ground)
-390|Chimchar (Fire)
-391|Monferno (Fire Fighting)
-392|Infernape (Fire Fighting)
-393|Piplup (Water)
-394|Prinplup (Water)
-395|Empoleon (Water Steel)
-396|Starly (Normal Flying)
-397|Staravia (Normal Flying)
-398|Staraptor (Normal Flying)
-399|Bidoof (Normal)
-400|Bibarel (Normal Water)
-401|Kricketot (Bug)
-402|Kricketune (Bug)
-403|Shinx (Electric)
-404|Luxio (Electric)
-405|Luxray (Electric)
-406|Budew (Grass Poison)
-407|Roserade (Grass Poison)
-408|Cranidos (Rock)
-409|Rampardos (Rock)
-410|Shieldon (Rock Steel)
-411|Bastiodon (Rock Steel)
-412|Burmy (Bug)
-413|Wormadam (Bug Grass)
-414|Mothim (Bug Flying)
-415|Combee (Bug Flying)
-416|Vespiquen (Bug Flying)
-417|Pachirisu (Electric)
-418|Buizel (Water)
-419|Floatzel (Water)
-420|Cherubi (Grass)
-421|Cherrim (Grass)
-422|Shellos (Water)
-423|Gastrodon (Water Ground)
-424|Ambipom (Normal)
-425|Drifloon (Ghost Flying)
-426|Drifblim (Ghost Flying)
-427|Buneary (Normal)
-428|Lopunny (Normal)
-429|Mismagius Ghost
-430|Honchkrow (Dark Flying)
-431|Glameow (Normal)
-432|Purugly (Normal)
-433|Chingling (Psychic)
-434|Stunky (Poison Dark)
-435|Skuntank (Poison Dark)
-436|Bronzor (Steel Psychic)
-437|Bronzong (Steel Psychic)
-438|Bonsly (Rock)
-439|Mime Jr. (Psychic Fairy)
-440|Happiny (Normal)
-441|Chatot (Normal Flying)
-442|Spiritomb (Ghost Dark)
-443|Gible (Dragon Ground)
-444|Gabite (Dragon Ground)
-445|Garchomp (Dragon Ground)
-446|Munchlax (Normal)
-447|Riolu (Fighting)
-448|Lucario (Fighting Steel)
-449|Hippopotas (Ground)
-450|Hippowdon (Ground)
-451|Skorupi (Poison Bug)
-452|Drapion (Poison Dark)
-453|Croagunk (Poison Fighting)
-454|Toxicroak (Poison Fighting)
-455|Carnivine (Grass)
-456|Finneon (Water)
-457|Lumineon (Water)
-458|Mantyke (Water Flying)
-459|Snover (Grass Ice)
-460|Abomasnow (Grass Ice)
-461|Weavile (Dark Ice)
-462|Magnezone (Electric Steel)
-463|Lickilicky (Normal)
-464|Rhyperior (Ground Rock)
-465|Tangrowth (Grass)
-466|Electivire (Electric
-467)|Magmortar (Fire)
-468|Togekiss (Fairy Flying)
-469|Yanmega (Bug Flying)
-470|Leafeon (Grass)
-471|Glaceon (Ice)
-472|Gliscor (Ground Flying)
-473|Mamoswine (Ice Ground)
-474|Porygon-Z (Normal)
-475|Gallade (Psychic Fighting)
-476|Probopass (Rock Steel)
-477|Dusknoir (Ghost)
-478|Froslass (Ice Ghost)
-479|Rotom (Electric Ghost)
-480|Uxie (Psychic)
-481|Mesprit (Psychic)
-482|Azelf (Psychic)
-483|Dialga (Steel Dragon)
-484|Palkia (Water Dragon)
-485|Heatran (Fire Steel)
-486|Regigigas (Normal)
-487|Giratina (Ghost Dragon)
-488|Cresselia (Psychic)
-489|Phione (Water)
-490|Manaphy (Water)
-491|Darkrai (Dark)
-492|Shaymin (Grass)
-493|Arceus (Normal)
+387 (Grass)|Turtwig
+388 (Grass)|Grotle
+389 (Grass Ground)|Torterra
+390 (Fire)|Chimchar
+391 (Fire Fighting)|Monferno
+392 (Fire Fighting)|Infernape
+393 (Water)|Piplup
+394 (Water)|Prinplup
+395 (Water Steel)|Empoleon
+396 (Normal Flying)|Starly
+397 (Normal Flying)|Staravia
+398 (Normal Flying)|Staraptor
+399 (Normal)|Bidoof
+400 (Normal Water)|Bibarel
+401 (Bug)|Kricketot
+402 (Bug)|Kricketune
+403 (Electric)|Shinx
+404 (Electric)|Luxio
+405 (Electric)|Luxray
+406 (Grass Poison)|Budew
+407 (Grass Poison)|Roserade
+408 (Rock)|Cranidos
+409 (Rock)|Rampardos
+410 (Rock Steel)|Shieldon
+411 (Rock Steel)|Bastiodon
+412 (Bug)|Burmy
+413 (Bug Grass)|Wormadam
+414 (Bug Flying)|Mothim
+415 (Bug Flying)|Combee
+416 (Bug Flying)|Vespiquen
+417 (Electric)|Pachirisu
+418 (Water)|Buizel
+419 (Water)|Floatzel
+420 (Grass)|Cherubi
+421 (Grass)|Cherrim
+422 (Water)|Shellos
+423 (Water Ground)|Gastrodon
+424 (Normal)|Ambipom
+425 (Ghost Flying)|Drifloon
+426 (Ghost Flying)|Drifblim
+427 (Normal)|Buneary
+428 (Normal)|Lopunny
+429 Ghost|Mismagius
+430 (Dark Flying)|Honchkrow
+431 (Normal)|Glameow
+432 (Normal)|Purugly
+433 (Psychic)|Chingling
+434 (Poison Dark)|Stunky
+435 (Poison Dark)|Skuntank
+436 (Steel Psychic)|Bronzor
+437 (Steel Psychic)|Bronzong
+438 (Rock)|Bonsly
+439 Jr. (Psychic Fairy)|Mime
+440 (Normal)|Happiny
+441 (Normal Flying)|Chatot
+442 (Ghost Dark)|Spiritomb
+443 (Dragon Ground)|Gible
+444 (Dragon Ground)|Gabite
+445 (Dragon Ground)|Garchomp
+446 (Normal)|Munchlax
+447 (Fighting)|Riolu
+448 (Fighting Steel)|Lucario
+449 (Ground)|Hippopotas
+450 (Ground)|Hippowdon
+451 (Poison Bug)|Skorupi
+452 (Poison Dark)|Drapion
+453 (Poison Fighting)|Croagunk
+454 (Poison Fighting)|Toxicroak
+455 (Grass)|Carnivine
+456 (Water)|Finneon
+457 (Water)|Lumineon
+458 (Water Flying)|Mantyke
+459 (Grass Ice)|Snover
+460 (Grass Ice)|Abomasnow
+461 (Dark Ice)|Weavile
+462 (Electric Steel)|Magnezone
+463 (Normal)|Lickilicky
+464 (Ground Rock)|Rhyperior
+465 (Grass)|Tangrowth
+466 (Electric|Electivire
+467) (Fire)|Magmortar
+468 (Fairy Flying)|Togekiss
+469 (Bug Flying)|Yanmega
+470 (Grass)|Leafeon
+471 (Ice)|Glaceon
+472 (Ground Flying)|Gliscor
+473 (Ice Ground)|Mamoswine
+474 (Normal)|Porygon-Z
+475 (Psychic Fighting)|Gallade
+476 (Rock Steel)|Probopass
+477 (Ghost)|Dusknoir
+478 (Ice Ghost)|Froslass
+479 (Electric Ghost)|Rotom
+480 (Psychic)|Uxie
+481 (Psychic)|Mesprit
+482 (Psychic)|Azelf
+483 (Steel Dragon)|Dialga
+484 (Water Dragon)|Palkia
+485 (Fire Steel)|Heatran
+486 (Normal)|Regigigas
+487 (Ghost Dragon)|Giratina
+488 (Psychic)|Cresselia
+489 (Water)|Phione
+490 (Water)|Manaphy
+491 (Dark)|Darkrai
+492 (Grass)|Shaymin
+493 (Normal)|Arceus

@@ -1,120 +1,120 @@
-906|Sprigatito (Grass)
-907|Floragato (Grass)
-908|Meowscarada (Grass Dark)
-909|Fuecoco (Fire)
-910|Crocalor (Fire)
-911|Skeledirge (Fire Ghost)
-912|Quaxly (Water)
-913|Quaxwell (Water)
-914|Quaquaval (Water Fighting)
-915|Lechonk (Normal)
-916|Oinkologne (Normal)
-917|Tarountula (Bug)
-918|Spidops (Bug)
-919|Nymble (Bug)
-920|Lokix (Bug Dark)
-921|Pawmi (Electric)
-922|Pawmo (Electric Fighting)
-923|Pawmot (Electric Fighting)
-924|Tandemaus (Normal)
-925|Maushold (Normal)
-926|Fidough (Fairy)
-927|Dachsbun (Fairy)
-928|Smoliv (Grass Normal)
-929|Dolliv (Grass Normal)
-930|Arboliva (Grass Normal)
-931|Squawkabilly (Normal Flying)
-932|Nacli (Rock)
-933|Naclstack (Rock)
-934|Garganacl (Rock)
-935|Charcadet (Fire)
-936|Armarouge (Fire Psychic)
-937|Ceruledge (Fire Ghost)
-938|Tadbulb (Electric)
-939|Bellibolt (Electric)
-940|Wattrel (Electric Flying)
-941|Kilowattrel (Electric Flying)
-942|Maschiff (Dark)
-943|Mabosstiff (Dark)
-944|Shroodle (Poison Normal)
-945|Grafaiai (Poison Normal)
-946|Bramblin (Grass Ghost)
-947|Brambleghast (Grass Ghost)
-948|Toedscool (Ground Grass)
-949|Toedscruel (Ground Grass)
-950|Klawf (Rock)
-951|Capsakid (Grass)
-952|Scovillain (Grass Fire)
-953|Rellor (Bug)
-954|Rabsca (Bug Psychic)
-955|Flittle (Psychic)
-956|Espathra (Psychic)
-957|Tinkatink (Fairy Steel)
-958|Tinkatuff (Fairy Steel)
-959|Tinkaton (Fairy Steel)
-960|Wiglett (Water)
-961|Wugtrio (Water)
-962|Bombirdier (Flying Dark)
-963|Finizen (Water)
-964|Palafin (Water)
-965|Varoom (Steel Poison)
-966|Revavroom (Steel Poison)
-967|Cyclizar (Dragon Normal)
-968|Orthworm (Steel)
-969|Glimmet (Rock Poison)
-970|Glimmora (Rock Poison)
-971|Greavard (Ghost)
-972|Houndstone (Ghost)
-973|Flamigo (Flying Fighting)
-974|Cetoddle (Ice)
-975|Cetitan (Ice)
-976|Veluza (Water Psychic)
-977|Dondozo (Water)
-978|Tatsugiri (Dragon Water)
-979|Annihilape (Fighting Ghost)
-980|Clodsire (Poison Ground)
-981|Farigiraf (Normal Psychic)
-982|Dudunsparce (Normal)
-983|Kingambit (Dark Steel)
-984|Great Tusk (Ground Fighting)
-985|Scream Tail (Fairy Psychic)
-986|Brute Bonnet (Grass Dark)
-987|Flutter Mane (Ghost Fairy)
-988|Slither Wing (Bug Fighting)
-989|Sandy Shocks (Electric Ground)
-990|Iron Treads (Ground Steel)
-991|Iron Bundle (Ice Water)
-992|Iron Hands (Fighting Electric)
-993|Iron Jugulis (Dark Flying)
-994|Iron Moth (Fire Poison)
-995|Iron Thorns (Rock Electric)
-996|Frigibax (Dragon Ice)
-997|Arctibax (Dragon Ice)
-998|Baxcalibur (Dragon Ice)
-999|Gimmighoul (Ghost)
-1000|Gholdengo (Steel Ghost)
-1001|Wo-Chien (Dark Grass)
-1002|Chien-Pao (Dark Ice)
-1003|Ting-Lu (Dark Ground)
-1004|Chi-Yu (Dark Fire)
-1005|Roaring Moon (Dragon Dark)
-1006|Iron Valiant (Fairy Fighting)
-1007|Koraidon (Fighting Dragon)
-1008|Miraidon (Electric Dragon)
-1009|Walking (Wake Water) Dragon
-1010|Iron Leaves (Grass Psychic)
-1011|Dipplin (Grass Dragon)
-1012|Poltchageist (Grass Ghost)
-1013|Sinistcha (Grass Ghost)
-1014|Okidogi (Poison Fighting)
-1015|Munkidori (Poison Psychic)
-1016|Fezandipiti (Poison Fairy)
-1017|Ogerpon (Grass)
-1018|Archaludon (Steel Dragon)
-1019|Hydrapple (Grass Dragon)
-1020|Gouging Fire (Fire Dragon)
-1021|Raging Bolt (Electric Dragon)
-1022|Iron Boulder (Rock Psychic)
-1023|Iron Crown (Steel Psychic)
-1024|Terapagos (Normal)
-1025|Pecharunt (Poison Ghost)
+906 (Grass)|Sprigatito
+907 (Grass)|Floragato
+908 (Grass Dark)|Meowscarada
+909 (Fire)|Fuecoco
+910 (Fire)|Crocalor
+911 (Fire Ghost)|Skeledirge
+912 (Water)|Quaxly
+913 (Water)|Quaxwell
+914 (Water Fighting)|Quaquaval
+915 (Normal)|Lechonk
+916 (Normal)|Oinkologne
+917 (Bug)|Tarountula
+918 (Bug)|Spidops
+919 (Bug)|Nymble
+920 (Bug Dark)|Lokix
+921 (Electric)|Pawmi
+922 (Electric Fighting)|Pawmo
+923 (Electric Fighting)|Pawmot
+924 (Normal)|Tandemaus
+925 (Normal)|Maushold
+926 (Fairy)|Fidough
+927 (Fairy)|Dachsbun
+928 (Grass Normal)|Smoliv
+929 (Grass Normal)|Dolliv
+930 (Grass Normal)|Arboliva
+931 (Normal Flying)|Squawkabilly
+932 (Rock)|Nacli
+933 (Rock)|Naclstack
+934 (Rock)|Garganacl
+935 (Fire)|Charcadet
+936 (Fire Psychic)|Armarouge
+937 (Fire Ghost)|Ceruledge
+938 (Electric)|Tadbulb
+939 (Electric)|Bellibolt
+940 (Electric Flying)|Wattrel
+941 (Electric Flying)|Kilowattrel
+942 (Dark)|Maschiff
+943 (Dark)|Mabosstiff
+944 (Poison Normal)|Shroodle
+945 (Poison Normal)|Grafaiai
+946 (Grass Ghost)|Bramblin
+947 (Grass Ghost)|Brambleghast
+948 (Ground Grass)|Toedscool
+949 (Ground Grass)|Toedscruel
+950 (Rock)|Klawf
+951 (Grass)|Capsakid
+952 (Grass Fire)|Scovillain
+953 (Bug)|Rellor
+954 (Bug Psychic)|Rabsca
+955 (Psychic)|Flittle
+956 (Psychic)|Espathra
+957 (Fairy Steel)|Tinkatink
+958 (Fairy Steel)|Tinkatuff
+959 (Fairy Steel)|Tinkaton
+960 (Water)|Wiglett
+961 (Water)|Wugtrio
+962 (Flying Dark)|Bombirdier
+963 (Water)|Finizen
+964 (Water)|Palafin
+965 (Steel Poison)|Varoom
+966 (Steel Poison)|Revavroom
+967 (Dragon Normal)|Cyclizar
+968 (Steel)|Orthworm
+969 (Rock Poison)|Glimmet
+970 (Rock Poison)|Glimmora
+971 (Ghost)|Greavard
+972 (Ghost)|Houndstone
+973 (Flying Fighting)|Flamigo
+974 (Ice)|Cetoddle
+975 (Ice)|Cetitan
+976 (Water Psychic)|Veluza
+977 (Water)|Dondozo
+978 (Dragon Water)|Tatsugiri
+979 (Fighting Ghost)|Annihilape
+980 (Poison Ground)|Clodsire
+981 (Normal Psychic)|Farigiraf
+982 (Normal)|Dudunsparce
+983 (Dark Steel)|Kingambit
+984 (Ground Fighting)|Great Tusk
+985 (Fairy Psychic)|Scream Tail
+986 (Grass Dark)|Brute Bonnet
+987 (Ghost Fairy)|Flutter Mane
+988 (Bug Fighting)|Slither Wing
+989 (Electric Ground)|Sandy Shocks
+990 (Ground Steel)|Iron Treads
+991 (Ice Water)|Iron Bundle
+992 (Fighting Electric)|Iron Hands
+993 (Dark Flying)|Iron Jugulis
+994 (Fire Poison)|Iron Moth
+995 (Rock Electric)|Iron Thorns
+996 (Dragon Ice)|Frigibax
+997 (Dragon Ice)|Arctibax
+998 (Dragon Ice)|Baxcalibur
+999 (Ghost)|Gimmighoul
+1000 (Steel Ghost)|Gholdengo
+1001 (Dark Grass)|Wo-Chien
+1002 (Dark Ice)|Chien-Pao
+1003 (Dark Ground)|Ting-Lu
+1004 (Dark Fire)|Chi-Yu
+1005 (Dragon Dark)|Roaring Moon
+1006 (Fairy Fighting)|Iron Valiant
+1007 (Fighting Dragon)|Koraidon
+1008 (Electric Dragon)|Miraidon
+1009 (Wake Water) Dragon|Walking
+1010 (Grass Psychic)|Iron Leaves
+1011 (Grass Dragon)|Dipplin
+1012 (Grass Ghost)|Poltchageist
+1013 (Grass Ghost)|Sinistcha
+1014 (Poison Fighting)|Okidogi
+1015 (Poison Psychic)|Munkidori
+1016 (Poison Fairy)|Fezandipiti
+1017 (Grass)|Ogerpon
+1018 (Steel Dragon)|Archaludon
+1019 (Grass Dragon)|Hydrapple
+1020 (Fire Dragon)|Gouging Fire
+1021 (Electric Dragon)|Raging Bolt
+1022 (Rock Psychic)|Iron Boulder
+1023 (Steel Psychic)|Iron Crown
+1024 (Normal)|Terapagos
+1025 (Poison Ghost)|Pecharunt

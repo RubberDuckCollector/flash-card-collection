@@ -1,100 +1,100 @@
-152|Chikorita (Grass)
-153|Bayleef (Grass)
-154|Meganium (Grass)
-155|Cyndaquil (Fire)
-156|Quilava (Fire)
-157|Typhlosion (Fire)
-158|Totodile (Water)
-159|Croconaw (Water)
-160|Feraligatr (Water)
-161|Sentret (Normal)
-162|Furret (Normal)
-163|Hoothoot (Normal Flying)
-164|Noctowl (Normal Flying)
-165|Ledyba (Bug Flying)
-166|Ledian (Bug Flying)
-167|Spinarak (Bug Poison)
-168|Ariados (Bug Poison)
-169|Crobat (Poison Flying)
-170|Chinchou (Water Electric)
-171|Lanturn (Water Electric)
-172|Pichu (Electric)
-173|Cleffa (Fairy)
-174|Igglybuff (Normal Fairy)
-175|Togepi (Fairy)
-176|Togetic (Fairy Flying)
-177|Natu (Psychic Flying)
-178|Xatu (Psychic Flying)
-179|Mareep (Electric)
-180|Flaaffy (Electric)
-181|Ampharos (Electric)
-182|Bellossom (Grass)
-183|Marill (Water Fairy)
-184|Azumarill (Water Fairy)
-185|Sudowoodo (Rock)
-186|Politoed (Water)
-187|Hoppip (Grass Flying)
-188|Skiploom (Grass Flying)
-189|Jumpluff (Grass Flying)
-190|Aipom (Normal)
-191|Sunkern (Grass)
-192|Sunflora (Grass)
-193|Yanma (Bug Flying)
-194|Wooper (Water Ground)
-195|Quagsire (Water Ground)
-196|Espeon (Psychic)
-197|Umbreon (Dark)
-198|Murkrow (Dark Flying)
-199|Slowking (Water Psychic)
-200|Misdreavus (Ghost)
-201|Unown (Psychic)
-202|Wobbuffet (Psychic)
-203|Girafarig (Normal Psychic)
-204|Pineco (Bug)
-205|Forretress (Bug Steel)
-206|Dunsparce (Normal)
-207|Gligar (Ground Flying)
-208|Steelix (Steel Ground)
-209|Snubbull (Fairy)
-210|Granbull (Fairy)
-211|Qwilfish (Water Poison)
-212|Scizor (Bug Steel)
-213|Shuckle (Bug Rock)
-214|Heracross (Bug Fighting)
-215|Sneasel (Dark Ice)
-216|Teddiursa (Normal)
-217|Ursaring (Normal)
-218|Slugma (Fire)
-219|Magcargo (Fire Rock)
-220|Swinub (Ice Ground)
-221|Piloswine (Ice Ground)
-222|Corsola (Water Rock)
-223|Remoraid (Water)
-224|Octillery (Water)
-225|Delibird (Ice Flying)
-226|Mantine (Water Flying)
-227|Skarmory (Steel Flying)
-228|Houndour (Dark Fire)
-229|Houndoom (Dark Fire)
-230|Kingdra (Water Dragon)
-231|Phanpy (Ground)
-232|Donphan (Ground)
-233|Porygon2 (Normal)
-234|Stantler (Normal)
-235|Smeargle (Normal)
-236|Tyrogue (Fighting)
-237|Hitmontop (Fighting)
-238|Smoochum (Ice Psychic)
-239|Elekid (Electric)
-240|Magby (Fire)
-241|Miltank (Normal)
-242|Blissey (Normal)
-243|Raikou Electric
-244|Entei (Fire)
-245|Suicune (Water)
-246|Larvitar (Rock Ground)
-247|Pupitar (Rock Ground)
-248|Tyranitar (Rock Dark)
-249|Lugia (Psychic Flying)
-250|Ho-oh (Fire Flying)
-251|Celebi (Psychic Grass)
+152 (Grass)|Chikorita
+153 (Grass)|Bayleef
+154 (Grass)|Meganium
+155 (Fire)|Cyndaquil
+156 (Fire)|Quilava
+157 (Fire)|Typhlosion
+158 (Water)|Totodile
+159 (Water)|Croconaw
+160 (Water)|Feraligatr
+161 (Normal)|Sentret
+162 (Normal)|Furret
+163 (Normal Flying)|Hoothoot
+164 (Normal Flying)|Noctowl
+165 (Bug Flying)|Ledyba
+166 (Bug Flying)|Ledian
+167 (Bug Poison)|Spinarak
+168 (Bug Poison)|Ariados
+169 (Poison Flying)|Crobat
+170 (Water Electric)|Chinchou
+171 (Water Electric)|Lanturn
+172 (Electric)|Pichu
+173 (Fairy)|Cleffa
+174 (Normal Fairy)|Igglybuff
+175 (Fairy)|Togepi
+176 (Fairy Flying)|Togetic
+177 (Psychic Flying)|Natu
+178 (Psychic Flying)|Xatu
+179 (Electric)|Mareep
+180 (Electric)|Flaaffy
+181 (Electric)|Ampharos
+182 (Grass)|Bellossom
+183 (Water Fairy)|Marill
+184 (Water Fairy)|Azumarill
+185 (Rock)|Sudowoodo
+186 (Water)|Politoed
+187 (Grass Flying)|Hoppip
+188 (Grass Flying)|Skiploom
+189 (Grass Flying)|Jumpluff
+190 (Normal)|Aipom
+191 (Grass)|Sunkern
+192 (Grass)|Sunflora
+193 (Bug Flying)|Yanma
+194 (Water Ground)|Wooper
+195 (Water Ground)|Quagsire
+196 (Psychic)|Espeon
+197 (Dark)|Umbreon
+198 (Dark Flying)|Murkrow
+199 (Water Psychic)|Slowking
+200 (Ghost)|Misdreavus
+201 (Psychic)|Unown
+202 (Psychic)|Wobbuffet
+203 (Normal Psychic)|Girafarig
+204 (Bug)|Pineco
+205 (Bug Steel)|Forretress
+206 (Normal)|Dunsparce
+207 (Ground Flying)|Gligar
+208 (Steel Ground)|Steelix
+209 (Fairy)|Snubbull
+210 (Fairy)|Granbull
+211 (Water Poison)|Qwilfish
+212 (Bug Steel)|Scizor
+213 (Bug Rock)|Shuckle
+214 (Bug Fighting)|Heracross
+215 (Dark Ice)|Sneasel
+216 (Normal)|Teddiursa
+217 (Normal)|Ursaring
+218 (Fire)|Slugma
+219 (Fire Rock)|Magcargo
+220 (Ice Ground)|Swinub
+221 (Ice Ground)|Piloswine
+222 (Water Rock)|Corsola
+223 (Water)|Remoraid
+224 (Water)|Octillery
+225 (Ice Flying)|Delibird
+226 (Water Flying)|Mantine
+227 (Steel Flying)|Skarmory
+228 (Dark Fire)|Houndour
+229 (Dark Fire)|Houndoom
+230 (Water Dragon)|Kingdra
+231 (Ground)|Phanpy
+232 (Ground)|Donphan
+233 (Normal)|Porygon2
+234 (Normal)|Stantler
+235 (Normal)|Smeargle
+236 (Fighting)|Tyrogue
+237 (Fighting)|Hitmontop
+238 (Ice Psychic)|Smoochum
+239 (Electric)|Elekid
+240 (Fire)|Magby
+241 (Normal)|Miltank
+242 (Normal)|Blissey
+243 Electric|Raikou
+244 (Fire)|Entei
+245 (Water)|Suicune
+246 (Rock Ground)|Larvitar
+247 (Rock Ground)|Pupitar
+248 (Rock Dark)|Tyranitar
+249 (Psychic Flying)|Lugia
+250 (Fire Flying)|Ho-oh
+251 (Psychic Grass)|Celebi

@@ -1,96 +1,96 @@
-810|Grookey (Grass)
-811|Thwackey (Grass)
-812|Rillaboom (Grass)
-813|Scorbunny (Fire)
-814|Raboot (Fire)
-815|Cinderace (Fire)
-816|Sobble (Water)
-817|Drizzile (Water)
-818|Inteleon (Water)
-819|Skwovet (Normal)
-820|Greedent (Normal)
-821|Rookidee (Flying)
-822|Corvisquire (Flying)
-823|Corviknight (Flying Steel)
-824|Blipbug (Bug)
-825|Dottler (Bug Psychic)
-826|Orbeetle (Bug Psychic)
-827|Nickit (Dark)
-828|Thievul (Dark)
-829|Gossifleur (Grass)
-830|Eldegoss (Grass)
-831|Wooloo (Normal)
-832|Dubwool (Normal)
-833|Chewtle (Water)
-834|Drednaw (Water Rock)
-835|Yamper (Electric)
-836|Boltund (Electric)
-837|Rolycoly (Rock)
-838|Carkol (Rock Fire)
-839|Coalossal (Rock Fire)
-840|Applin (Grass Dragon)
-841|Flapple (Grass Dragon)
-842|Appletun (Grass Dragon)
-843|Silicobra (Ground)
-844|Sandaconda (Ground)
-845|Cramorant (Flying Water)
-846|Arrokuda (Water)
-847|Barraskewda (Water)
-848|Toxel (Electric Poison)
-849|Toxtricity (Electric Poison)
-850|Sizzlipede (Fire Bug)
-851|Centiskorch (Fire Bug)
-852|Clobbopus (Fighting)
-853|Grapploct (Fighting)
-854|Sinistea (Ghost)
-855|Polteageist (Ghost)
-856|Hatenna (Psychic)
-857|Hattrem (Psychic)
-858|Hatterene (Psychic Fairy)
-859|Impidimp (Dark Fairy)
-860|Morgrem (Dark Fairy)
-861|Grimmsnarl (Dark Fairy)
-862|Obstagoon (Dark Normal)
-863|Perrserker (Steel)
-864|Cursola (Ghost)
-865|Sirfetch'd (Fighting)
-866|Mr. Rime (Ice Psychic)
-867|Runerigus (Ground Ghost)
-868|Milcery (Fairy)
-869|Alcremie (Fairy)
-870|Falinks (Fighting)
-871|Pincurchin (Electric)
-872|Snom (Ice Bug)
-873|Frosmoth (Ice Bug)
-874|Stonjourner (Rock)
-875|Eiscue (Ice)
-876|Indeedee (Psychic Normal)
-877|Morpeko (Electric Dark)
-878|Cufant (Steel)
-879|Copperajah (Steel)
-880|Dracozolt (Electric Dragon)
-881|Arctozolt (Electric Ice)
-882|Dracovish (Water Dragon)
-883|Arctovish (Water Ice)
-884|Duraludon (Steel Dragon)
-885|Dreepy (Dragon Ghost)
-886|Drakloak (Dragon Ghost)
-887|Dragapult (Dragon Ghost)
-888|Zacian (Fairy)
-889|Zamazenta (Fighting)
-890|Eternatus (Poison Dragon)
-891|Kubfu (Fighting)
-892|Urshifu (Fighting Dark)
-893|Zarude (Dark Grass)
-894|Regieleki (Electric)
-895|Regidrago (Dragon)
-896|Glastrier (Ice)
-897|Spectrier (Ghost)
-898|Calyrex (Psychic Grass)
-899|Wyrdeer (Normal Psychic)
-900|Kleavor (Bug Rock)
-901|Ursaluna (Ground Normal)
-902|Basculegion (Water Ghost)
-903|Sneasler (Fighting Poison)
-904|Overqwil (Dark Poison)
-905|Enamorus (Fairy Flying)
+810 (Grass)|Grookey
+811 (Grass)|Thwackey
+812 (Grass)|Rillaboom
+813 (Fire)|Scorbunny
+814 (Fire)|Raboot
+815 (Fire)|Cinderace
+816 (Water)|Sobble
+817 (Water)|Drizzile
+818 (Water)|Inteleon
+819 (Normal)|Skwovet
+820 (Normal)|Greedent
+821 (Flying)|Rookidee
+822 (Flying)|Corvisquire
+823 (Flying Steel)|Corviknight
+824 (Bug)|Blipbug
+825 (Bug Psychic)|Dottler
+826 (Bug Psychic)|Orbeetle
+827 (Dark)|Nickit
+828 (Dark)|Thievul
+829 (Grass)|Gossifleur
+830 (Grass)|Eldegoss
+831 (Normal)|Wooloo
+832 (Normal)|Dubwool
+833 (Water)|Chewtle
+834 (Water Rock)|Drednaw
+835 (Electric)|Yamper
+836 (Electric)|Boltund
+837 (Rock)|Rolycoly
+838 (Rock Fire)|Carkol
+839 (Rock Fire)|Coalossal
+840 (Grass Dragon)|Applin
+841 (Grass Dragon)|Flapple
+842 (Grass Dragon)|Appletun
+843 (Ground)|Silicobra
+844 (Ground)|Sandaconda
+845 (Flying Water)|Cramorant
+846 (Water)|Arrokuda
+847 (Water)|Barraskewda
+848 (Electric Poison)|Toxel
+849 (Electric Poison)|Toxtricity
+850 (Fire Bug)|Sizzlipede
+851 (Fire Bug)|Centiskorch
+852 (Fighting)|Clobbopus
+853 (Fighting)|Grapploct
+854 (Ghost)|Sinistea
+855 (Ghost)|Polteageist
+856 (Psychic)|Hatenna
+857 (Psychic)|Hattrem
+858 (Psychic Fairy)|Hatterene
+859 (Dark Fairy)|Impidimp
+860 (Dark Fairy)|Morgrem
+861 (Dark Fairy)|Grimmsnarl
+862 (Dark Normal)|Obstagoon
+863 (Steel)|Perrserker
+864 (Ghost)|Cursola
+865 (Fighting)|Sirfetch'd
+866 (Ice Psychic)|Mr. Rime
+867 (Ground Ghost)|Runerigus
+868 (Fairy)|Milcery
+869 (Fairy)|Alcremie
+870 (Fighting)|Falinks
+871 (Electric)|Pincurchin
+872 (Ice Bug)|Snom
+873 (Ice Bug)|Frosmoth
+874 (Rock)|Stonjourner
+875 (Ice)|Eiscue
+876 (Psychic Normal)|Indeedee
+877 (Electric Dark)|Morpeko
+878 (Steel)|Cufant
+879 (Steel)|Copperajah
+880 (Electric Dragon)|Dracozolt
+881 (Electric Ice)|Arctozolt
+882 (Water Dragon)|Dracovish
+883 (Water Ice)|Arctovish
+884 (Steel Dragon)|Duraludon
+885 (Dragon Ghost)|Dreepy
+886 (Dragon Ghost)|Drakloak
+887 (Dragon Ghost)|Dragapult
+888 (Fairy)|Zacian
+889 (Fighting)|Zamazenta
+890 (Poison Dragon)|Eternatus
+891 (Fighting)|Kubfu
+892 (Fighting Dark)|Urshifu
+893 (Dark Grass)|Zarude
+894 (Electric)|Regieleki
+895 (Dragon)|Regidrago
+896 (Ice)|Glastrier
+897 (Ghost)|Spectrier
+898 (Psychic Grass)|Calyrex
+899 (Normal Psychic)|Wyrdeer
+900 (Bug Rock)|Kleavor
+901 (Ground Normal)|Ursaluna
+902 (Water Ghost)|Basculegion
+903 (Fighting Poison)|Sneasler
+904 (Dark Poison)|Overqwil
+905 (Fairy Flying)|Enamorus
