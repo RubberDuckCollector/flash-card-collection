@@ -26,10 +26,10 @@
 26|Raichu
 27|Sandshrew
 28|Sandslash
-29 male|Nidoran
+29|Nidoran female
 30|Nidorina
 31|Nidoqueen
-32 female|Nidoran
+32|Nidoran male
 33|Nidorino
 34|Nidoking
 35|Clefairy

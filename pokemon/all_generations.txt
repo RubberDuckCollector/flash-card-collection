@@ -26,10 +26,10 @@
 26 (Electric)|Raichu
 27 (Ground)|Sandshrew
 28 (Ground)|Sandslash
-29 male (Poison)|Nidoran
+29 (Poison)|Nidoran female
 30 (Poison)|Nidorina
 31 (Poison Ground)|Nidoqueen
-32 female (Poison)|Nidoran
+32 (Poison)|Nidoran male
 33 (Poison)|Nidorino
 34 (Poison Ground)|Nidoking
 35 (Fairy)|Clefairy
@@ -119,7 +119,7 @@
 119 (Water)|Seaking
 120 (Water)|Staryu
 121 (Water Psychic)|Starmie
-122 Mime (Psychic Fairy)|Mr.
+122 (Psychic Fairy)|Mr. Mime
 123 (Bug Flying)|Scyther
 124 (Ice Psychic)|Jynx
 125 (Electric)|Electabuzz
@@ -240,7 +240,7 @@
 240 (Fire)|Magby
 241 (Normal)|Miltank
 242 (Normal)|Blissey
-243 Electric|Raikou
+243 (Electric)|Raikou
 244 (Fire)|Entei
 245 (Water)|Suicune
 246 (Rock Ground)|Larvitar
@@ -362,7 +362,7 @@
 362 (Ice)|Glalie
 363 (Ice Water)|Spheal
 364 (Ice Water)|Sealeo
-365 Ice Water|Walrein
+365 (Ice Water)|Walrein
 366 (Water)|Clamperl
 367 (Water)|Huntail
 368 (Water)|Gorebyss
@@ -426,7 +426,7 @@
 426 (Ghost Flying)|Drifblim
 427 (Normal)|Buneary
 428 (Normal)|Lopunny
-429 Ghost|Mismagius
+429 (Ghost)|Mismagius
 430 (Dark Flying)|Honchkrow
 431 (Normal)|Glameow
 432 (Normal)|Purugly
@@ -436,7 +436,7 @@
 436 (Steel Psychic)|Bronzor
 437 (Steel Psychic)|Bronzong
 438 (Rock)|Bonsly
-439 Jr. (Psychic Fairy)|Mime
+439 (Psychic Fairy)|Mime Jr.
 440 (Normal)|Happiny
 441 (Normal Flying)|Chatot
 442 (Ghost Dark)|Spiritomb
@@ -464,7 +464,7 @@
 464 (Ground Rock)|Rhyperior
 465 (Grass)|Tangrowth
 466 (Electric|Electivire
-467) (Fire)|Magmortar
+467 (Fire)|Magmortar
 468 (Fairy Flying)|Togekiss
 469 (Bug Flying)|Yanmega
 470 (Grass)|Leafeon

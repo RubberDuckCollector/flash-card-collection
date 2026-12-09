@@ -26,10 +26,10 @@
 26 (Electric)|Raichu
 27 (Ground)|Sandshrew
 28 (Ground)|Sandslash
-29 male (Poison)|Nidoran
+29 (Poison)|Nidoran female
 30 (Poison)|Nidorina
 31 (Poison Ground)|Nidoqueen
-32 female (Poison)|Nidoran
+32 (Poison)|Nidoran male
 33 (Poison)|Nidorino
 34 (Poison Ground)|Nidoking
 35 (Fairy)|Clefairy
