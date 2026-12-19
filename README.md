@@ -1,10 +1,4 @@
-<!-- vim-markdown-toc GFM -->
-
-* [Flash cards](#flash-cards)
-* [How to add one of these flash card sets to Quizlet (as of early 2025)](#how-to-add-one-of-these-flash-card-sets-to-quizlet-as-of-early-2025)
-* [Humanities](#humanities)
-    * [Languages](#languages)
-        * [Dutch](#dutch)
+Dutch](#dutch)
         * [German](#german)
         * [Japanese](#japanese)
         * [Russian](#russian)
@@ -60,7 +54,6 @@ For my own version of this that redoes Quizlet write in my own style, check out 
 
 - Flash cards:
     - Cannot find any active GCSE or A level courses on Dutch in the UK. The closest I can find is an old OCR course however I haven't found any textbooks and the course was discontinued just before the switch from A*-U to 9-1.
-    - Dutch flash cards have plurals for all nouns because it's a bit confusing
 
 ### German
 
