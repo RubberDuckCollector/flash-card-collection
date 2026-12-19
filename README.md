@@ -11,7 +11,6 @@
         * [Spanish](#spanish)
 * [STEM](#stem)
     * [Computer Science](#computer-science)
-* [Philosophies and thought processes](#philosophies-and-thought-processes)
 * [Todo](#todo)
 
 <!-- vim-markdown-toc -->
@@ -56,11 +55,6 @@ For my own version of this that redoes Quizlet write in my own style, check out 
 # Humanities
 
 ## Languages
-
-- My flash card sets are more suited to me than the ones in the textbook for my flash card learning technique, and that might also be the case with other people.
-    - e.g in spanish, the masculine + feminine forms of each adjective are in my cards in a more explicit format compared to the textbook
-    - the male + female versions of nouns like *jefe* and *jefa* are actually in there in my flash cards, whereas the Spanish textbooks I've made the cards from don't have them written down
-    - this makes it easier to recall feminine versions of words because they are given equal significance in the flash card set, which is not the case in the textbooks, making my flash cards more usable
 
 ### Dutch
 
@@ -118,22 +112,6 @@ For my own version of this that redoes Quizlet write in my own style, check out 
         - From OCR H046
     - A2:
         - From OCR H446
-
-# Philosophies and thought processes
-
-I intentionally didn't incorporate a tag system (like in Anki) because:
-
-1. The environment in which I made this system and its supporting project <https://github.com/RubberDuckCollector/quizlet-write>.
-2. Programming skill
-
-- I was about to do A Levels and needed an offline solution to vocab practise.
-Making the flash card system as simple as possible allowed me to build core
-functionality quickly to start vocab revision as soon as I could.
-
-- Not having sophisticated systems like Anki's tracking or tags also helps me
-to stay focused on the most important aspects of the task, which is "learn
-these X words by Y date". I don't need to continuously monitor my activity, I
-either know the vocab or I don't.
 
 # Todo
 
