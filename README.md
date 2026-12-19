@@ -11,8 +11,6 @@ Dutch](#dutch)
 
 # Flash cards
 
-Find the Quizlet forms of my cards [here!](https://quizlet.com/Eingabeaufforderung/folders) This Github repo will be more up-to-date though.
-
 **These flash cards are stored in text files in the format `term|definition`.
 Feel free to write your own code that parses them and quizzes you. I have
 gotten the vocab from other places, but I have also tried my best to alter them
