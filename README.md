@@ -1,7 +1,7 @@
 <!-- vim-markdown-toc GFM -->
 
 * [Flash cards](#flash-cards)
-* [How to add one of these flash card sets to Quizlet](#how-to-add-one-of-these-flash-card-sets-to-quizlet)
+* [How to add one of these flash card sets to Quizlet (as of early 2025)](#how-to-add-one-of-these-flash-card-sets-to-quizlet-as-of-early-2025)
 * [Humanities](#humanities)
     * [Languages](#languages)
         * [Dutch](#dutch)
@@ -22,20 +22,19 @@ Find the Quizlet forms of my cards [here!](https://quizlet.com/Eingabeaufforderu
 
 **These flash cards are stored in text files in the format `term|definition`.
 Feel free to write your own code that parses them and quizzes you. I have
-gotten the vocab from other places naturally, I can't conjure up vocab for
-languages I'm learning, but I have also tried my best to alter them to fit me
-the best (e.g adding the feminine versions of adjectives and jobs for
-Spanish)**
+gotten the vocab from other places, but I have also tried my best to alter them
+to fit me the best (e.g adding the feminine versions of adjectives and
+professions for Spanish)**
 
-***THERE WILL BE SPELLING MISTAKES AND FACTUAL ERRORS IN THE FLASHCARDS, COPY BLINDLY AT YOUR OWN RISK.***
+***THERE WILL PROBABLY BE SPELLING MISTAKES AND FACTUAL ERRORS IN THE FLASHCARDS, COPY BLINDLY AT YOUR OWN RISK.***
 
 I am actively working on fixing spelling mistakes and factual errors but I'm not perfect.
 
-**If you find an error, submit a pull request and I'll try to figure out how that works and fix the error**
+**If you find an error, let me know and I'll correct it.**
 
-For my own version of this that redoes quizlet write in my own style, check out [quizlet-write](https://github.com/RubberDuckCollector/quizlet-write)!
+For my own version of this that redoes Quizlet write in my own style, check out [quizlet-write](https://github.com/RubberDuckCollector/quizlet-write).
 
-# How to add one of these flash card sets to Quizlet
+# How to add one of these flash card sets to Quizlet (as of early 2025)
 
 1. Create your flash card set on Quizlet if you haven't already.
 ![Step 1: Create your flash card set on Quizlet if you haven't already.](assets/step_1.png)
