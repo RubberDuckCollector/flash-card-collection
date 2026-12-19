@@ -191,3 +191,4 @@ to disagree (starts with w-)|widersprechen
 to doubt (starts with z-)|to doubt
 to back up your argument (starts with b-)|begründen
 to conentrate (reflexive)|sich konzentrieren
+the event (something less concrete)|das Ereignis(se)

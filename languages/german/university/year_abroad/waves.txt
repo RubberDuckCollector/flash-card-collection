@@ -1,0 +1,18 @@
+the wave (starts with W-)|die Welle
+the vibration (starts with V-)|die Vibration
+the propogation (of a wave)|die Ausbreitung
+the direction of wave travel/propagation; direction of energy transfer|die Ausbreitungsrichtung
+the longitudinal wave|die Longitudinalwelle
+the transverse wave|die Transversalwelle
+Longitudinal waves oscillate parallel to the direction of wave propagation.|Longitudinalwellen schwingen parallel zur Ausbreitungsrichtung.
+Transverse waves oscillate perpendicular to the direction of wave propagation.|Transversalwellen schwingen senkrecht zur Ausbreitungsrichtung.
+the type of wave|die Wellenart
+the distance (starts with A-)|der Abstand
+the amplitude|die Amplitude
+the wave crest, the peak|der Wellenberg
+the oscillation|die Schwingung
+the deflection (of a wave)|die Auslenkung
+the wavelength|die Wellenläge
+the trough|das Wellental(¨er)
+the wavespeed|die Ausbreitungsgeschwindigkeit
+
