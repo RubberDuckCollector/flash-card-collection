@@ -1,6 +1,35 @@
-el caracol|barraskilo
-el caballo|zaldia
-gato|katua
-perro|txakurra
-pez|arraina
-pájaro|txoria
+caracol|barraskilo
+caballo|zaldi
+gato|katu
+perro|txakur
+pez|arrain
+pájaro|txori
+conejo|untxi
+vaca|behi
+toro|zezen
+cerdo|txerri
+oveja|ardi
+pato|ahate
+gallina|oilo
+gallo|oilar
+león|lehoi
+cebra|zebra
+oso|hartz
+lobo|otso
+ciervo|orein
+cocodrilo|krokodilo
+mono|tximino
+serpiente|suge
+gorila|gorila
+tigre|tigre
+jirafa|jirafa
+elefante|elefante
+ballena|balea
+tiburón|marrazo
+delfín|izurde
+tortuga|dortoka
+orca|orka
+pulpo|olagarro
+cangrejo|karramarro
+medusa|marmoka
+foca|itsas txakur

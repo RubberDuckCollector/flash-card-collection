@@ -1,3 +1,4 @@
+* null|ноль
 * eins|один
 * zwei|два
 * drei|три

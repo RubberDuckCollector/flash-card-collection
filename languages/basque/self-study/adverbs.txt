@@ -28,8 +28,12 @@ el día |etzi
 ahora mismo|oraintxe bertan
 después|gero
 antes|lehen
+ahora|orain
 tiempo del día (e.g. a las ocho, etc.)|~tan
 bien|ongi
 mal|gaizki
 mañana (empieza con g-)|goiz
 frecuentemente|sarritan
+siempre|~ero
+cada semana|astero
+nunca|inoiz

@@ -1,0 +1,30 @@
+ciudad|hiri
+casa|etxe
+edificio|eraikin
+calle|kalle
+carretera [road, highway]|errepide
+tienda|denda
+mercado|merkatu
+supermercado|supermerkatu
+hotel|hotel
+restaurante|jatetxe
+banco|banketxe
+aeropuerto|aireportu
+parada de autobús|autobus-geltoki
+estación de tren|tren-geltoki
+biblioteca|liburutegi
+hospital|ospitale
+museo|museo
+cine|zinema
+teatro|antzoki
+escuela|eskola
+iglesia|eliza
+farmacia|botika
+parque|parke
+asiento [seat]|eserleku
+puente|zubi
+río|ibai
+centro (de la ciudad)|erdigune
+rotonda|biribilgune
+paso de cebra|zebra-bide
+aparcamiento|aparkaleku

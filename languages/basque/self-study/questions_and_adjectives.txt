@@ -42,4 +42,4 @@ necesario, necesaria|beharrezkoa/k
 importante|beharrezko
 popular; famoso|famatu
 bien|ongi
-mal|gaizki
+mal (empieza con g-)|gaizki

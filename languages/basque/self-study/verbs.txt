@@ -3,7 +3,7 @@ estar (aux.) (izan)|egon
 vivir (aux.) (izan)|bizi
 comer (aux.) (eduki)|jan
 beber (aux.) (eduki)|edan
-jugar|jokatu
+jugar (aux.) (eduki)|jokatu
 aprender; estudiar (aux.) (eduki)|ikasi
 leer (aux.) (eduki)|irakurri
 pensar|pentsatu
