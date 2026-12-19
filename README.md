@@ -74,7 +74,7 @@ For my own version of this that redoes Quizlet write in my own style, check out 
             - From AQA A Level Year 2 German (ISBN: 978-0-19-836686-7)
     - University: 
         - Year 1/2: from Wie Geht's 10th edition
-            - **If an adjective such as „letzt-” is written with a - on the end, it means you add the conjugation as necessary. E.g: „letzte Woche”**
+            - **If an adjective such as „letzt-” is written with a - on the end, it denotes the root/base morpheme.**
 
 ### Japanese
 
@@ -99,7 +99,6 @@ For my own version of this that redoes Quizlet write in my own style, check out 
         - A2:
             - From AQA A Level Year 2 Spanish (ISBN: 978-0-19-836687-4)
             - Réquiem cards slightly adapted where I think I've made them more usable for this quizlet-style setting (ISBN: 978-0-7190-3222-6)
-                - **note: these spanish words are from the 30s and some are archaic (or at least may have old spelling)**
 
 # STEM
 
