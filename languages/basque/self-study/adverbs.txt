@@ -1,7 +1,7 @@
 el tiempo (reloj)|denbora
 la frequencia|maiztasuna
 la cantidad|kantitatea
-a veces|batzutan
+a veces|batzuetan
 cerca de|[~<t>ik] gertu
 lejos|[~<t>ik] urrun
 dentro; en|barruan
@@ -34,6 +34,12 @@ bien|ongi
 mal|gaizki
 mañana (empieza con g-)|goiz
 frecuentemente|sarritan
-siempre|~ero
-cada semana|astero
+siempre (sufijo)|~ero
+todas las semanas, cada semana|astero
+todos los días, cada día|egunero
+una vez al mes|hilean bein
+siempre|beti
 nunca|inoiz
+a menudo|askotan
+normalmente|normalean
+a menudo, muchas veces|askotan

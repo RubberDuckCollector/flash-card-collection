@@ -68,3 +68,4 @@ buscar (aux.) (eduki)|bilatu
 encontrar (aux.) (eduki)|aurkitu
 perder (aux.) (eduki)|galdu
 usar (aux.) (eduki)|erabili
+desayunar (aux.) (eduki)|gosaldo
