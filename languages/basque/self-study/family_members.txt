@@ -9,11 +9,12 @@ tía|izeba
 tío|osaba
 primo|lehengusua
 prima|lehengusina
-suegro|aitaginarreba
-suegra|amaginarreba
-cuñado|koinatua/koinata
-gato|katua
-perro|txakurra
-pez|arraina
-pájaro|txoria
+suegro [father-in-law]|aitaginarreba
+suegra [mother-in-law]|amaginarreba
+cuñado [brother-in-law]|koinatu
+cuñado [brother-in-law]|koinata
+gato|katu
+perro|txakur
+pez|arrain
+pájaro|txori
 con ~ (alguien, algo, etc.)|~kin
