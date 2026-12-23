@@ -13,7 +13,7 @@ suegro|aitaginarreba
 suegra|amaginarreba
 cuñado|koinatua/koinata
 gato|katua
-perro|txakurra
-pez|arraina
-pájaro|txoria
+perro|txakur
+pez|arrain
+pájaro|txori
 con ~ (alguien, algo, etc.)|~kin
