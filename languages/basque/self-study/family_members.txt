@@ -12,7 +12,7 @@ prima|lehengusina
 suegro [father-in-law]|aitaginarreba
 suegra [mother-in-law]|amaginarreba
 cuñado [brother-in-law]|koinatu
-cuñado [brother-in-law]|koinata
+cuñada [brother-in-law]|koinata
 gato|katu
 perro|txakur
 pez|arrain
