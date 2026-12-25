@@ -1,26 +1,27 @@
 to accept (starts with "ak-")|akzeptieren
 to change (starts with ä-)|ändern
-to pay attention, to watch out, to take care (starts with a-)|aufpassen
-popular (starts with b-)|beliebt
+to pay attention, to watch out, to take care (starts with a-) (separable verb)|aufpassen
+popular (starts with "bel-")|beliebt
 the job, profession (starts with "Ber-")|der Beruf(e)
-famous|berühmt
-the data (plual form, answer this without an article)|Daten
-therefore, because of that (starts with d-)|deshalb
+famous (starts with "ber-")|berühmt
+the calendar dates|die Daten
+the data (like on a computer) (pl.)|die Dateien
+therefore, because of that (starts with "des-")|deshalb
 as well (starts with e-)|ebenfalls
 either (starts with e-)|entweder
 or (starts with o-)|oder
-the danger (starts with g-)|die Gefahr(en)
+the danger (starts with G-)|die Gefahr(en)
 (the) same, equal, immediately (starts with g-)|gleich
 informed|informiert
 the content|der Inhalt(e)
 to communicate|kommunizieren
-to control|kontrollieren
+to control (starts with k-)|kontrollieren
 free of charge (starts with k-, lit. "costless")|kostenlos
-mostly, usually (starts with m-)|meist
+mostly, usually (starts with m-)|meist-
 to misuse, to abuse|missbrauchen
-the misunderstanding|das Missverstädnis(se)
+the misunderstanding|das Missverständnis(se)
 the message, news|die Nachricht(en)
-the user (starts with n-)|der Nutzer(-)
+the user (starts with N-)|der Nutzer(-)
 the password|das Passwort(¨er)
 embarrasing (looks like "painful")|peinlich
 private|privat
@@ -28,19 +29,19 @@ the piece of advice|der Ratschlag(¨e)
 regular(ly)|regelmäßig
 24/7|rund um die Uhr
 all around the world|rund um die Welt
-to send (start with s)|schicken
+to send (start with "sc-")|schicken
 to protect (starts with s-)|schützen
 sure, safe, secure|sicher
 the SMS text|die SMS
 the nickname|der Spitzname(n)
 every day, daily|täglich
 unknown|unbekannt
-inexperienced|unerfahren
-various, different|verschieden
+inexperienced (starts with u-)|unerfahren
+various, different|verschieden-
 careful (adjective) (starts with v-)|vorsichtig
 the character (in text)|das Zeichen(-)
 to destroy|zerstören
-the purpose (starts with z-)|der Zweck(e)
+the purpose (starts with "Zw-")|der Zweck(e)
 alarming|alarmierend
 the outsider (male)|der Außenseiter(-)
 the outsider (female)|die Außenseiterin(nen)
@@ -48,12 +49,11 @@ the threat|die Bedrohung(en)
 the insult|die Beleidigung(en)
 worrying|beunruhigend
 the letter (that you send in an envelope) (starts with "Br-")|der Brief(e)
-the date|das Datum
-the dates|die Daten
+the calendar date|das Datum
 the influence|der Einfluss(¨e)
 the purchase|der Einkauf(¨e)
 the email|die E-Mail(s)
-the experience (starts with e-)|das Erlebnis(se)
+the experience (starts with "Erl-")|das Erlebnis(se)
 to tell, to narrate|erzählen
 to keep secret|geheim halten
 to ignore|ignorieren
@@ -64,7 +64,7 @@ educational, informative (starts with lowercase L-)|lehrreich
 unfortunately (starts with lowercase L-)|leider
 to bully (starts with m-)|mobben
 the network|das Netzwerk(e)
-recently|neulich
+recently (starts with n-)|neulich
 risky|riskant
 the role|die Rolle(n)
 bad (ends with "-mm")|schlimm
@@ -75,10 +75,10 @@ the technology|die Technologie(n)
 uncontrollable|unkontrollierbar
 entertaining (starts with u-)|unterhaltsam
 in contact with|in Verbindung mit
-to conceal, to hide|verheimlichen
+to conceal, to hide (starts with "verh-")|verheimlichen
 to publish|veröffentlichen
 old-fashioned|altmodisch
-the connection|der Anschluss(¨e)
+the connection (starts with A-)|der Anschluss(¨e)
 special, particularly, especially (starts with b-)|besonders
 stupid (starts with b-)|blöd
 the thingy|das Dings
@@ -92,16 +92,16 @@ the diary, calendar|der Kalender(-)
 to concentrate (reflexive)|sich konzentrieren
 to take with|mitnehmen
 necessary (starts with "nö-")|nötig
-that's right/correct|das stimmt
-the study, research|die Studie
+that's right/correct (2 words)|das stimmt
+the research study|die Studie
 the tariff, scale of charges|der Tarif(e)
 perhaps (starts with v-)|vielleicht
 the alarm clock|der Wecker(-)
-the route, way, path (starts with w-)|der Weg(e)
+the route, way, path (starts with W-)|der Weg(e)
 to show (starts with z-)|zeigen
-in every way|in allem
+in every way (2 words)|in allem
 the answering machine, messaging service|die Anwendung(en)
-to master, to manage, to control|beherrschen
+to master, to manage, to control (starts with b-)|beherrschen
 affected (starts with b-)|betroffen
 wide, broad|breit
 then, in those days|damals
@@ -121,11 +121,11 @@ the misuse, abuse|der Missbrauch(¨e)
 the surface|die Oberfläche(n)
 the victim|das Opfer(-)
 to check (starts with p-)|prüfen
-in general (last word starts with r-)|in der Regel
+in general (last word starts with R-)|in der Regel
 to range|reichen
 the thing, stuff (starts with S-)|die Sache(n)
-the joke (starts with s-)|der Scherz(e)
+the joke (starts with S-)|der Scherz(e)
 the fight, brawl|die Schlägerei(en)
 to commit suicide|Selbstmord begehen
-unwanted|unerwünscht
+unwanted (starts with u-)|unerwünscht
 to change (starts with w-)|wechseln
