@@ -4,7 +4,7 @@ to watch, to look at (starts with "anse-") (separable verb)|ansehen
 sold out|ausverkauft
 German-speaking|deutschsprachig
 successful|erfolgreich
-it's about (3 words)|es geht um
+It's about (3 words)|Es geht um
 the starring role, main role|die Hauptrolle(n)
 to release (a music record etc.) (starts with h-) (separable verb)|herausbringen
 to meet, to get to know (separable verb)|kennenlernen
@@ -39,7 +39,7 @@ the old town|die Altstadt
 the roast chicken|das Brathähnchen(-)
 the meatball (like "frikandel")|die Frikadelle(n)
 the breakfast|das Frühstück(e)
-to enjoy|genießen
+to enjoy (starts with g-)|genießen
 the chicken (starts with H-)|das Hähnchen(-)
 the raspberry|die Himbeere(n)
 the honey|der Honig
@@ -70,7 +70,7 @@ the main course|das Hauptgericht(e)
 to get, to fetch (starts with h-)|holen
 the waiter|der Kellner(-)
 the waitress|die Kellnerin(nen)
-it's OK, it doesn't matter (3 words)|es macht nichts
+it's OK, it doesn't matter. (3 words)|Es macht nichts.
 the skimmed milk|die Magermilch
 the sea view|der Meeresblick(e)
 the seafood (pl)|die Meeresfrüchte
@@ -79,7 +79,7 @@ mussels (pl) (answer this without an article)|Muscheln
 the bill (starts with R-)|die Rechnung(en)
 the menu (starts with S-)|die Speisekarte(n)
 the piece|das Stück(e)
-I'm sorry.|Das tut mir leid.
+I'm sorry.|Es tut mir leid.
 to avoid (starts with v-)|vermeiden
 a greedy eater/glutton|der Vielfraß(e)
 the starter|die Vorspeise(n)
@@ -97,7 +97,7 @@ tiring (starts with e-)|ermüdend
 the fencing (sport)|das Fechten
 to get a breath of fresh air (3 words)|frische Luft schnappen
 the guided tour (starts with F-)|die Führung(en)
-the barbecue|der Grillabend(e)
+the barbecue evening|der Grillabend(e)
 great (starts with "gr-")|großartig
 to juggle|jonglieren
 the youth club|der Jugendklub(s)
