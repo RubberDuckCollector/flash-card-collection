@@ -17,7 +17,7 @@ heart-shaped|herzförmig
 the witch|die Hexe(n)
 the cardboard, cardboard box|der Karton
 childish|kindisch
-cheesy|kitschig
+cheesy, kitsch|kitschig
 to stick|kleben
 funny, comical, strange, odd|komisch
 the costume|das Kostüm(e)
@@ -27,7 +27,7 @@ the neighbour|der Nachba(n)
 the teddy bear|der Plüschbär(en)
 the chocolate (in a box of chocolates)|die Praline(n)
 the street party|das Straßenfest(e)
-the trick|der Streic(e)
+the trick (starts with S-)|der Streich(e)
 the Valentine's Day|der Valentinstag(e)
 to put on fancy dress, to dress up, to disguise oneself (reflexive)|sich verkleiden
 the magician|der Zauberer(-)
@@ -73,9 +73,9 @@ the tin, pewter|das Zinn
 to get, receive|bekommen
 especially|besonders
 naughty, evil, angry|böse
-another word for: carnival (starts with F-) (masculine noun)|der Fasching
+carnival (starts with F-) (masculine noun)|der Fasching
 the period of fasting, Lent|die Fastenzeit
-another word for: carnival (starts with F-) (feminine noun)|die Fastnacht
+carnival (starts with F-) (feminine noun)|die Fastnacht
 the celebration (starts with "Fei"-)|die Feier
 the celebration (starts with "Fes"-)|die Festlichkeit(en)
 the prayer|das Gebet(e)
@@ -103,7 +103,7 @@ to drive away (separable verb)|wegtreiben
 the time|die Zeit
 to take down (separable verb)|abbauen
 to pick up, to collect (separable verb)|abholen
-the store room|der Abstellraum(e)
+the store room|der Abstellraum(¨e)
 agreed (starts with e-)|einverstanden
 amazing (starts with e-)|erstaunlich
 festive|festlich
