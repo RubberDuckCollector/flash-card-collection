@@ -2,7 +2,7 @@ the acquaintance, friend (male)|der Bekannte(n)
 the acquaintance, friend (female)|die Bekannte(n)
 to report (as a journalist) (starts with "ber-")|berichten
 the fried sausage|die Bratwurst(¨e)
-brightly coloured|bunt
+multicoloured, brightly coloured|bunt
 to celebrate|feiern
 the firework (display)|das Feuerwerk(e)
 the spring|der Frühling
@@ -10,22 +10,22 @@ the poem|das Gedicht(e)
 the loved one (1 word) (male)|der Geliebte(n)
 the loved one (1 word) (female)|die Geliebte(n)
 the ghost (starts with "Ges-")|das Gespenst(er)
-to barbecue|grillen
+to barbecue, to grill|grillen
 spooky (starts with "gr-")|gruselig
-the heart|das Herz(n)
+the heart|das Herz(e)
 heart-shaped|herzförmig
 the witch|die Hexe(n)
 the cardboard, cardboard box|der Karton
 childish|kindisch
 cheesy, kitsch|kitschig
 to stick|kleben
-funny, comical, strange, odd|komisch
+odd, strange, funny|komisch
 the costume|das Kostüm(e)
 the pumpkin|der Kürbis(se)
 the lantern|die Laterne(n)
-the neighbour|der Nachba(n)
+the neighbour|der Nachbar(n)
 the teddy bear|der Plüschbär(en)
-the chocolate (in a box of chocolates)|die Praline(n)
+the praline|die Praline(n)
 the street party|das Straßenfest(e)
 the trick (starts with S-)|der Streich(e)
 the Valentine's Day|der Valentinstag(e)
@@ -39,8 +39,8 @@ the custom, tradition (starts with B-)|der Brauch(¨e)
 to burn (be on fire)|brennen
 to interpret (understand in a certain way)|deuten
 fragrant, nice smelling, sweet-smelling|duftend
-the restriction|die Einschränkung(en)
-to heat|erheitzen
+the restriction (starts with E-)|die Einschränkung(en)
+to heat|erhitzen
 to set (conjeal, solidify)|erstarren
 the finch|der Fink(en)
 fluid, liquid (adjective)|flüssig
@@ -59,27 +59,27 @@ the parrot|der Papagei(n)
 the puzzle|das Rätsel(-)
 the traveller (male)|der Reisende(n)
 the traveller (female)|die Reisende(n)
-the collection|die Sammlung(n)
+the collection|die Sammlung(en)
 the castle, palace|das Schloss(¨er)
 to melt|schmelzen
 the bowl (starts with "Schü-")|die Schüssel(n)
 sun-drenched|sonnenreich
-different, varied|unterschiedlich
+different, varied (adj.)|unterschiedlich
 spoilt (e.g child)|verwöhnt
 the Remembrance Day|der Volkstrauertag
-to predict|vorhersagen
+to predict (separable verb)|vorhersagen
 to wish for (reflexive)|sich wünschen
 the tin, pewter|das Zinn
-to get, receive|bekommen
+to get, receive (starts with b-)|bekommen
 especially|besonders
 naughty, evil, angry|böse
-carnival (starts with F-) (masculine noun)|der Fasching
+Fasching (masculine noun)|der Fasching
 the period of fasting, Lent|die Fastenzeit
 carnival (starts with F-) (feminine noun)|die Fastnacht
 the celebration (starts with "Fei"-)|die Feier
 the celebration (starts with "Fes"-)|die Festlichkeit(en)
 the prayer|das Gebet(e)
-the spirits (pl)|die Geister
+the spirits (pl)|die Geiste
 exact(ly) (starts with g-)|genau
 the bell|die Glocke(n)
 holy|heilig
@@ -99,7 +99,7 @@ the relatives (pl)|die Verwandten
 to prepare (separable verb)|vorbereiten
 the float (in a procession)|der Wagen(-)
 to awaken|wecken
-to drive away (separable verb)|wegtreiben
+to drive away (starts with w-) (separable verb)|wegtreiben
 the time|die Zeit
 to take down (separable verb)|abbauen
 to pick up, to collect (separable verb)|abholen
@@ -127,6 +127,6 @@ the Christmas card|die Weihnachtskarte(n)
 the Christmas Day|der erste Weihnachtstag
 the Boxing Day|der zweite Weihnachtstag
 the frankincense|der Weihrauch
-the Christmas list, wish list|der Wunschzettel(-)
+the wish list, the Christmas list|der Wunschzettel(-)
 to go back to (has "auf" after the word) (separable verb)|zurückgehen auf
 to get together, to come together (separable verb)|zusammenkommen
