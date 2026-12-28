@@ -1,61 +1,63 @@
-on|an
+on (in "on the wall"), to (when writing a letter, E-Mail)|an
 on (top of)|auf
 the blanket, duvet|die Bettdecke(n)
 the bookshelf|das Bücherregal(e)
 the semi-detached house|das Doppelhaus(¨er)
 own (adj)|eigen
-the deteched house|das Einfamilienhaus(¨er)
-fortunately|zum Glück
+the detached house (starts with "Einf-")|das Einfamilienhaus(¨er)
+fortunately (2 words)|zum Glück
+fortunately (1 word)|glücklicherweise
 behind|hinter
 the high-rise block of flats|das Hochhaus(¨er)
 broken|kaputt
 the wardrobe|der Kleiderschrank(¨e)
-the pillow|das Kopfkissen(-)
+the pillow|das Kissen(-)
 the plant|die Pflanze(n)
 the terraced house|das Reihenhaus(¨er)
 the drawer|die Schublade(n)
 the outskirts of town|der Stadtrand(¨er)
 untidy|unordentlich
 under|unter
-in front of, before, outside|vor
-the wall (inside)|die Wand(¨e)
-the block of flats|der Wohnblock(s)
-(in) between|zwischen
+in front of, before, outside (starts with v-)|vor
+the wall (indoors, inside)|die Wand(¨e)
+the block of flats (starts with W-)|der Wohnblock(s)
+(in) between (starts with z-)|zwischen
 the store room|der Abstellraum(¨e)
 the lift|der Aufzug(¨e)
-to move out|ausziehen
+to move out (separable verb)|ausziehen
 the bathtub|die Badewanne(n)
-to be situated (reflexive)|sich befinden
+to be situated (starts with b-) (reflexive)|sich befinden
 particularly, especially|besonders
-the attic, loft|der Dachboden(¨en)
+the attic, loft (lit. "roof-floor[in, 'on the floor']")|der Dachboden(¨en)
 the roof tile|der Dachstein(e)
-in addition|dazu
-to cover|decken
-the hallway|die Diele(-n)
-to be suitable (reflexive)|sich eignen
-for relaxing|zum Entspannen
-the floor, storey (starts with E-)|die Etage(n)
-cosy, comfortable|gemütlich
+in addition (e.g. "mehrere Informationen ~")|dazu
+to cover (starts with d-)|decken
+the hallway|die Diele(n)
+to be suitable (starts with e-) (reflexive)|sich eignen
+"for relaxing"|zum Entspannen
+the floor, storey (this is a French word) (starts with E-)|die Etage(n)
+cosy, comfortable (starts with "gem-")|gemütlich
 roomy, spacious|geräumig
-pretty (starts with h-)|hübsch
+pretty (about someone's looks) (starts with h-)|hübsch
 the island|die Insel(n)
-the fireplaceder Kamin(e)
+the fireplace (starts with K-)|der Kamin(e)
 the cellar, basement (starts with K-)|der Keller(-)
 the coast|die Küste(n)
-the position|die Lage(-n)
+the position (starts with uppercase L-)|die Lage(n)
 the air conditioning|die Klimaanlage(n)
 the rent|die Miete(n)
-to rent|mieten
+to rent (where you are the tenant)|mieten
+to lease, rent (where you are the landlady, landlord)|vermieten
 the microwave oven|die Mikrowelle(n)
-the floor, storey (starts with O-)|das Obergeschoss(e)
+the top floor, upper floor (starts with O-)|das Obergeschoss(e)
 the escalator|die Rolltreppe(n)
 both ... and ...|sowohl ... als auch ...
-the storey, floor (starts with S-)|das Stockwerk(e)
+the storey, floor (starts with S-)|der Stock(¨e)
 the terrace, patio|die Terrasse(n)
 the freezer|der Tiefkühlschrank(¨e)
-the chest freezer|die Tiefkühltruhe(n)
+the chest freezer (last part of the word starts with t-)|die Tiefkühltruhe(n)
 the utility room|die Waschküche(n)
-the living space, floor area|die Wohnfläche(n)
+the living space, floor area (lit. "living-surface")|die Wohnfläche(n)
 the traffic light|die Ampel(n)
 the pharmacy|die Apotheke(n)
 the bakery; baker's shop|die Bäckerei(en)
@@ -67,63 +69,62 @@ the shop for electrical goods|das Elektrogeschäft(e)
 the factory|die Fabrik(en)
 the hairdresser (male)|der Friseur(e)
 the hairdresser (female)|die Friseurin(nen)
-teh pedestrian precinct|die Fußgängerzone(n)
-the region, area (starts with G-)|die Gegend(en)
+the pedestrian(ised) area|die Fußgängerzone(n)
+the region, area (Bereich: Landschaft) (starts with G-)|die Gegend(en)
 the harbour, port|der Hafen(¨)
-the main railway station|der Hauptbahnhot(¨e)
+the main railway station|der Hauptbahnhof(¨e)
 the capital city|die Hauptstadt(¨e)
 the jeweller's shop|das Juweliergeschäft(e)
-teh department store (starts with K-)|das Kaufhaus(¨er)
+the department store (starts with K-)|das Kaufhaus(¨er)
 the clothes shop|das Kleidergeschäft(e)
 the confectioner's|die Konditorei(en)
 the crossroads|die Kreuzung(en)
 the shop (starts with uppercase L-)|der Laden(¨)
 the grocer's shop|das Lebensmittelgeschäft(e)
 the marketplace|der Marktplatz(¨e)
-the wall (outside)|die Mauer(n)
+the wall (outdoors, outside) (think: "the Berlin Wall")|die Mauer(n)
 the butcher's shop|die Metzgerei(en)
-the greengrocer's shop|der Obst- und Gemüseladen(-läden)
-public transport (pl) (answer without article)|öffentliche Verkehrsmittel
+the greengrocer's shop|der Obst- und Gemüseladen(¨)
+public transport (pl) (answer without article)|öffentliches Verkehrsmittel
 the parking space|der Parkplatz(¨e)
 the price|der Preis(e)
-cheap, value for money (answer without article)|preiswert
+cheap, value for money (starts with p-)|preiswert
 the dry-cleaner's|die Reinigung(en)
-the suburban (fast) railway|die S-Bahn(en)
-even|sogar
-the (savings) bank|die Sparkasse(n)
+the suburban railway (think: London Overground)|die S-Bahn(en)
+even (e.g. "I even did something extra ...")|sogar
+the (savings) bank; Sparkasse|die Sparkasse(n)
 the suburb|der Vorort(e)
-the department store (starts with W-)|das Warenhaus(¨er)
-every two hours|alle zewi Stunden
-to offer (starts with a-)|anbieten
-pleasant|angenehm
+the department store (lit. "goods-house, warehouse") (starts with W-)|das Warenhaus(¨er)
+every two hours|alle zwei Stunden
+to offer (starts with a-) (separable verb)|anbieten
+pleasant (starts with a-)|angenehm
 unpleasant|unangenehm
-to attract|anziehen
-excellent|ausgezeichnet
-well-known, famous|bekannt
+to attract (starts with a-) (separable verb)|anziehen
+excellent (starts with a-)|ausgezeichnet
+well-known, famous (starts with "bek-")|bekannt
 the pavement|der Bürgersteig(e)
 the bus stop|die Bushaltestelle(n)
 the one-way street|die Einbahnstraße(n)
-away|entfernt
+away (as in, "far away")|entfernt
 the recovery, revival, relaxation|die Erholung(en)
 named, called|genannt
 free of charge (starts with g-)|gratis
 the green area, park|die Grünanlage(n)
-valuable|hochwertig
+valuable (starts with h-)|hochwertig
 the industrial area|das Industriegebiet(e)
 the church tower, spire|der Kirchturm(¨e)
 lively, busy|lebhaft
-a lot of, lots (2 words)|eine Menge
+a lot of, lots (2 words) (2nd word starts with M-)|eine Menge
 in the middle of (2 words)|mitten in
 the fashion chain|die Modekette(n)
 the fashion brand|die Modemarke(n)
-to be fed up with something|die Nase voll haben
+to be fed up with something (lit. "to have the nose full")|die Nase voll haben
 nowhere|nirgendwo
-the discount|der Rabatt(e)
+the discount (starts with R-)|der Rabatt(e)
 the cul-de-sac|die Sackgasse(n)
 the jewlery|der Schmuck
-the outskirts of the town/city|der Stadtrant(¨er)
-the part of town|der Stadtteil(e)
-the district, part of the town|das Stadtviertel(-)
+the part of town (2nd part of the word starts with t-)|der Stadtteil(e)
+the district, part of the town (lit. "city-quarter")|das Stadtviertel(-)
 unreliable|unzuverlässig
-the traffic|der Verkehr
-numerous|zahlreich
+the traffic (starts with V-)|der Verkehr
+numerous (starts with z-)|zahlreich
