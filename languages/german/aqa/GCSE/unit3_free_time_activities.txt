@@ -12,7 +12,7 @@ the comedy|die Komödie(n)
 the member|das Mitglied(er)
 the record company|die Plattenfirma(-en)
 the drum kit|das Schlagzeug
-the tour|die Tournee(s)
+the tour (starts with T-)|die Tournee(s)
 to sell|verkaufen
 worldwide|weltweit
 the adventure|das Abenteuer(-)
@@ -26,7 +26,7 @@ the century|das Jahrhundert(e)
 the big screen, cinema|die Leinwand(¨e)
 to feel like doing something (5 words)|Lust haben, etwas zu tun
 the director (starts with R-)|der Regisseur(e)
-the series (films/books) (starts with R-)|die Reihe(n)
+the series (e.g. in "a series of attempts") (starts with R-)|die Reihe(n)
 the actor|der Schauspieler(-)
 the actress|die Schauspielerin(nen)
 the participant|der Teilnehmer(-)
@@ -76,7 +76,7 @@ the sea view|der Meeresblick(e)
 the seafood (pl)|die Meeresfrüchte
 arduous, hard work (starts with m-)|mühsam
 mussels (pl) (answer this without an article)|Muscheln
-the bill (starts with R-)|die Rechnung(en)
+the bill (e.g. at a restaurant) (starts with R-)|die Rechnung(en)
 the menu (starts with S-)|die Speisekarte(n)
 the piece|das Stück(e)
 I'm sorry.|Es tut mir leid.
@@ -115,7 +115,8 @@ to hike, to walk|wandern
 the hike|die Wanderung(en)
 the fear|die Angst(¨e)
 exciting (starts with a-)|aufregend
-the equipment, kit|die Ausrüstung(en)
+exciting (this is more common than the other synonym in this set) (starts with s-)|spannend
+the equipment, kit (starts with A-)|die Ausrüstung(en)
 to accompany, to be with|begleiten
 to decide (reflexive)|sich entscheiden
 to experience (starts with "erl-")|erleben

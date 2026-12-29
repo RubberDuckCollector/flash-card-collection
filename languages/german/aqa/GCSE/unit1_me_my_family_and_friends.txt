@@ -30,17 +30,17 @@ the grandpa|der Opa(s)
 the partner (male)|der Partner(-)
 the partner (female)|die Partnerin(nen)
 the person|die Person(en)
-the town|die Stadt(¨e)
+the city, town|die Stadt(¨e)
 the step brother|der Stiefbruder(¨)
 the stepmother|die Stiefmutter(¨)
 the stepsister|die Stiefschwester(n)
 the stepfather|der Stiefvater(¨)
 the aunt|die Tante(n)
 the pocket money|das Taschengeld(er)
-the relationship (starts with V-)|das Verhältnis(se)
+the relationship (neuter noun) (starts with V-)|das Verhältnis(se)
 married|verheiratet
 engaged (to someone)|verlobt
-get on with (verb starts with v-) (reflexive)|sich verstehen mit
+get on with (verb starts with v-) (has "mit" after the word) (reflexive)|sich verstehen mit
 to call in, drop by, come by (starts with v-) (separable verb)|vorbeikommen
 the widow|die Witwe(n)
 the widower|der Witwer(-)
@@ -52,6 +52,7 @@ to get annoyed (reflexive)|sich ärgern
 to discuss|besprechen
 the relationship (starts with B-)|die Beziehung(en)
 to break up (4 words)|in die Brüche gehen
+to break up (this is more common than the other synonym in this set)|Schluss machen
 now and then|dann und wann
 the marriage|die Ehe(n)
 jealous|eifersüchtig
@@ -68,28 +69,28 @@ mean|gemein
 the reason|der Grund(e)
 helpful (lit. "help-ready")|hilfsbereit
 to be interested in (reflexive)|sich interessieren für
-to take care of, to look after (3 words) (reflexive)|sich kümmern um
+to take care of, to look after (starts with k-) (reflexive)|sich kümmern um
 to suffer, to stand (starts with lowercase L-)|leiden
 the solution|die Lösung(en)
 with each other, together (lit. "withoneanother")|miteinander
 necessary, essential (starts with "not-")|notwendig
 quiet, calm|ruhig
-to worry (reflexive)|sich Sörgen machen
+to worry (3 words) (reflexive)| Sörgen machen
 constantly (starts with s-)|ständig
 to argue (reflexive)|sich streiten
 to share|teilen
 unbearable|unerträglich
 to do, to undertake|unternehmen
 to spoil|verderben
-to rely on (reflexive)|sich verlassen auf
+to rely on (has "auf" after the word) (reflexive)|sich verlassen auf
 to introduce oneself, to imagine (reflexive) (separable verb)|sich vorstellen
-to turn to (reflexive)|sich wenden an
+to turn to (has "an" after the word) (reflexive)|sich wenden an
 important (starts with w-)|wichtig
 content, happy (starts with z-)|zufrieden
 to admit (separable verb)|zugeben
 reliable|zuverlässig
 different, differently, in a different way|anders
-excited|aufgeregt
+excited (starts with a-)|aufgeregt
 definite, definitely, certain, certainly (starts with b-)|bestimmt
 to need (starts with "br-")|brauchen
 against, opposed to something (starts with d-)|dagegen
@@ -97,7 +98,7 @@ to last (starts with d-)|dauern
 the married couple|das Ehepaar(e)
 honest|ehrlich
 to wait, to expect (starts with e-)|erwarten
-to look forward to (reflexive)|sich freuen auf
+to look forward to (has "auf" after the word) (reflexive)|sich freuen auf
 patient|geduldig
 the society|die Gesellschaft(en)
 the golden wedding|die goldene Hochzeit

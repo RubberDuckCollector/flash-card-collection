@@ -5,7 +5,7 @@ the fried sausage|die Bratwurst(¨e)
 multicoloured, brightly coloured|bunt
 to celebrate|feiern
 the firework (display)|das Feuerwerk(e)
-the spring|der Frühling
+the spring (season of the year)|der Frühling
 the poem|das Gedicht(e)
 the loved one (1 word) (male)|der Geliebte(n)
 the loved one (1 word) (female)|die Geliebte(n)
@@ -64,7 +64,7 @@ the castle, palace|das Schloss(¨er)
 to melt|schmelzen
 the bowl (starts with "Schü-")|die Schüssel(n)
 sun-drenched|sonnenreich
-different, varied (adj.)|unterschiedlich
+different, varied (adj.) (starts with u-)|unterschiedlich
 spoilt (e.g child)|verwöhnt
 the Remembrance Day|der Volkstrauertag
 to predict (separable verb)|vorhersagen
@@ -91,7 +91,7 @@ the light|das Licht(er)
 the crowd (starts with M-)|die Menge(n)
 to join in with/in something (has "bei" after the word) (used for general actions) (starts with m-)|mitmachen bei
 the mosque|die Moschee(n)
-to come from, to date from (has "aus" after the word)|stammen aus
+to come from, to date from (has "aus" after the word) (starts with s-)|stammen aus
 everywhere (starts with ü-)|überall
 the street procession|der Umzug(¨e)
 to drive out, to expel (starts with v-)|vertreiben

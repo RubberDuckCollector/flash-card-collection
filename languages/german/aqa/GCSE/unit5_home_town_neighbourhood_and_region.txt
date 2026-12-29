@@ -9,14 +9,14 @@ fortunately (2 words)|zum Glück
 fortunately (1 word)|glücklicherweise
 behind|hinter
 the high-rise block of flats|das Hochhaus(¨er)
-broken|kaputt
+broken (starts with k-)|kaputt
 the wardrobe|der Kleiderschrank(¨e)
 the pillow|das Kissen(-)
 the plant|die Pflanze(n)
 the terraced house|das Reihenhaus(¨er)
 the drawer|die Schublade(n)
 the outskirts of town|der Stadtrand(¨er)
-untidy|unordentlich
+untidy (lit. "un-orderly")|unordentlich
 under|unter
 in front of, before, outside (starts with v-)|vor
 the wall (indoors, inside)|die Wand(¨e)
@@ -105,14 +105,14 @@ well-known, famous (starts with "bek-")|bekannt
 the pavement|der Bürgersteig(e)
 the bus stop|die Bushaltestelle(n)
 the one-way street|die Einbahnstraße(n)
-away (as in, "far away")|entfernt
+away (as in, "far away", "20 minutes away")|entfernt
 the recovery, revival, relaxation|die Erholung(en)
 named, called|genannt
 free of charge (starts with g-)|gratis
 the green area, park|die Grünanlage(n)
 valuable (starts with h-)|hochwertig
 the industrial area|das Industriegebiet(e)
-the church tower, spire|der Kirchturm(¨e)
+the church tower, spire (starts with K-)|der Kirchturm(¨e)
 lively, busy|lebhaft
 a lot of, lots (2 words) (2nd word starts with M-)|eine Menge
 in the middle of (2 words)|mitten in

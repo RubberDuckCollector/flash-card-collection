@@ -1,5 +1,5 @@
 to accept (starts with "ak-")|akzeptieren
-to change (starts with ä-)|ändern
+to change, transform (starts with ä-)|ändern
 to pay attention, to watch out, to take care (starts with a-) (separable verb)|aufpassen
 popular (starts with "bel-")|beliebt
 the job, profession (starts with "Ber-")|der Beruf(e)
@@ -116,7 +116,7 @@ the identity theft|der Identitätsklau
 the chain|die Kette(n)
 the chain reaction|die Kettenreaktion(en)
 powerful (battery, processor)|leistungsstark
-the standard|der Maßstab(¨e)
+the standard (relating to quality) (starts with M-)|der Maßstab(¨e)
 the misuse, abuse|der Missbrauch(¨e)
 the surface|die Oberfläche(n)
 the victim|das Opfer(-)
@@ -128,4 +128,5 @@ the joke (starts with S-)|der Scherz(e)
 the fight, brawl|die Schlägerei(en)
 to commit suicide|Selbstmord begehen
 unwanted (starts with u-)|unerwünscht
-to change (starts with w-)|wechseln
+to change (e.g. change shoes) (starts with w-)|wechseln
+the battery life|die Akkulaufzeit
