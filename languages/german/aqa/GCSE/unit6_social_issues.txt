@@ -1,9 +1,9 @@
 the working day|der Arbeitstag(e)
 poor|arm
-the task, job (starts with A-)|die Aufgabe(n)
-to tidy up|aufräumen
+the task, job (starts with "Au-")|die Aufgabe(n)
+to tidy up (separable verb)|aufräumen
 actually, really (starts with e-)|eigentlich
-simple|einfach
+simple (starts with e-)|einfach
 fascinating|faszinierend
 to feed (starts with f-)|füttern
 the primary school|die Grundschule(n)
@@ -21,28 +21,28 @@ to go for a walk|spazieren gehen
 sweet, cute|süß
 the animal park, zoo|der Tierpark(s)
 the animal shelter|das Tierheim(e)
-teh environment|die Umwelt
+the environment|die Umwelt
 the lessons, teaching|der Unterricht
 to teach|unterrichten
 to spend (time)|verbringen
-to read (aloud)|vorlesen
+to read (aloud) (separable verb)|vorlesen
 the world map|die Weltkarte(n)
 at present|zurzeit
 the deforestation|die Abholzung(en)
 demanding|anspruchsvoll
-to sound (reflexive)|sich anhören
-to grow up|aufwachsen
+to sound (starts with a-) (reflexive) (separable verb)|sich anhören
+to grow up (separable verb)|aufwachsen
 satisfying|befriedigend
-to look after, to supervise|betreuen
+to look after, to supervise (starts with b-)|betreuen
 the boat|das Boot(e)
 dense|dicht
-real, genuine|echt
-voluntary|ehrenamtlich
-to reach|erreichen
+real, genuine (starts with e-)|echt
+voluntary (starts with e-)|ehrenamtlich
+to reach (starts with e-)|erreichen
 the field|das Feld(er)
 the area (starts with F-)|die Fläche(n)
 the voluntary work|die Freiwilligenarbeit
-the region, area (starts with G-)|das Gebiet(e)
+the region, area (starts with "Geb-")|das Gebiet(e)
 microchipped|gechippt
 endangered|gefährdet
 the captivity|die Gefangenschaft
@@ -56,28 +56,28 @@ the safety, security|die Sicherheit
 to donate|spenden
 the part (starts with T-)|der Teil(e)
 the animal lover|der Tierfreund(e)
-to check, to monitor|überprüfen
-the surrounding area, environment|die Umgebung(en)
+to check, to monitor (2nd part of the word starts with p-)|überprüfen
+the surrounding area, surroundings, environment (starts with U-)|die Umgebung(en)
 the orphan|die Waise(n)
 because of (starts with w-)|wegen
-to return|zurückkehren
-to give up|aufgeben
+to return (separable verb)|zurückkehren
+to give up (separable verb)|aufgeben
 to stop|aufhören
-besides, furthermore|außerdem
-that is why|daher
-therefore, because of that|deswegen
+besides, furthermore, apart from that, as well as that|außerdem
+that is why (starts with "dah-")|daher
+therefore, because of that (starts with "desw-")|deswegen
 the diet|die Diät(en)
 the laziness|die Faulheit
 obese|fettleibig
 nowadays|heutzutage
 the calorie|die Kalorie(n)
-to consume|konsumieren
+to consume (starts with k-)|konsumieren
 the hospital|das Krankenhaus(¨er)
 the cancer|der Krebs(e)
 the liver|die Leber
 the team (starts with M-)|die Mannschaft(en)
-damagind, harmful|schädlich
-to save|sparen
+damaging, harmful|schädlich
+to save (e.g. money)|sparen
 to die|sterben
 the couch potato, stay at home person (male)|der Stubenhocker(-)
 the couch potato, stay at home person (female)|die Stubenhockerin(nen)
@@ -85,39 +85,39 @@ the tobacco|der Tabak(e)
 the drop|der Tropfen(-)
 to improve, to get better|verbessern
 neither ... nor ...|weder ... noch ...
-to put on weight, to increase|zunehmen
-to be dependent on|abhängig sein von
-to offer (starts with a-)|anbieten
-instead of|anstatt
-sufficient(ly)|ausreichend
-drunk|betrunken
+to put on weight, to increase (separable verb)|zunehmen
+to be dependent on (has "von" after the word) (separable verb)|abhängig sein von
+to offer (starts with a-) (separable verb)|anbieten
+instead of (starts with a-)|anstatt
+sufficient(ly) (starts with a-)|ausreichend
+drunk (starts with "bet-")|betrunken
 the movement, exercise|die Bewegung(en)
 unconscious|bewusstlos
 to be sick, to break|brechen
 furthermore, moreover (starts with d-)|darüber hinaus
 the advice centre for drug addicts|die Drogenberatungsstelle(n)
-the course of withdrawal treatment, rehab|die Entziehungskur(en)
+the course of withdrawal treatment, rehab|der Entziehungskurs(en)
 to be sick (reflexive)|sich erbrechen
 the food, nourishment, nutrition|die Ernährung(en)
 the adult (male)|der Erwachsene(n)
 the adult (female)|die Erwachsene(n)
-the fire service|die Feuerwehr(en)
+the fire brigade|die Feuerwehr(en)
 the driving license|der Führerschein(e)
 the brain (starts with G-)|das Gehirn(e)
-the stomach|der Magen(¨)
+the stomach (starts with M-)|der Magen(¨)
 anorexic|magersüchtig
-the emergency service|der Rettungsdienst(e)
+the emergency service (2nd part of the word starts with d-)|der Rettungsdienst(e)
 to smell|riechen
 to damage|schaden
-to have ... ache|... schmerzen haben
+to have ... ache|...schmerzen haben
 otherwise, or else|sonst
 the needle exchange|der Spritzentausch
 the addiction|die Sucht(¨e)
 the overdose|die Überdosis(-dosen)
 the vegetarian (n) (male)|der Vegetarier(-)
 the vegetarian (n) (female)|die Vegetarierin(nen)
-vegetarian (adj)|begetarisch
-to be available (3 words)|zur Verfügung stehen
+vegetarian (adj.)|vegetarisch
+to be available (3 words) (formal)|zur Verfügung stehen
 the traffic accident|der Verkehrsunfall(¨e)
 the injury|die Verletzung(en)
 to waste|verschwenden

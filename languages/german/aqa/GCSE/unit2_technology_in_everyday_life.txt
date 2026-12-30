@@ -122,7 +122,7 @@ the surface|die Oberfläche(n)
 the victim|das Opfer(-)
 to check (starts with p-)|prüfen
 in general (last word starts with R-)|in der Regel
-to range|reichen
+to range (starts with r-)|reichen
 the thing, stuff (starts with S-)|die Sache(n)
 the joke (starts with S-)|der Scherz(e)
 the fight, brawl|die Schlägerei(en)
