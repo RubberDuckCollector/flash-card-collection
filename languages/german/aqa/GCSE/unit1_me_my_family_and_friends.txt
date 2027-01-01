@@ -47,9 +47,9 @@ the widower|der Witwer(-)
 to live, reside|wohnen
 three (of us), as a group of three|zu dritt
 together|zusammen
-the habit|die Angewohnheit(en)
+the habit (starts with A-)|die Angewohnheit(en)
 to get annoyed (reflexive)|sich ärgern
-to discuss|besprechen
+to discuss (starts with b-)|besprechen
 the relationship (starts with B-)|die Beziehung(en)
 to break up (4 words)|in die Brüche gehen
 to break up (this is more common than the other synonym in this set)|Schluss machen
@@ -68,18 +68,18 @@ the violin|die Geige(n)
 mean|gemein
 the reason|der Grund(e)
 helpful (lit. "help-ready")|hilfsbereit
-to be interested in (reflexive)|sich interessieren für
-to take care of, to look after (starts with k-) (reflexive)|sich kümmern um
+to be interested in (has "für" after the word) (reflexive)|sich interessieren für
+to take care of, to look after (has "um" after the word) (starts with k-) (reflexive)|sich kümmern um
 to suffer, to stand (starts with lowercase L-)|leiden
 the solution|die Lösung(en)
 with each other, together (lit. "withoneanother")|miteinander
 necessary, essential (starts with "not-")|notwendig
 quiet, calm|ruhig
-to worry (3 words) (reflexive)| Sörgen machen
+to worry (3 words) (reflexive)| sich Sörgen machen
 constantly (starts with s-)|ständig
 to argue (reflexive)|sich streiten
 to share|teilen
-unbearable|unerträglich
+unbearable (starts with "une-")|unerträglich
 to do, to undertake|unternehmen
 to spoil|verderben
 to rely on (has "auf" after the word) (reflexive)|sich verlassen auf
@@ -89,7 +89,7 @@ important (starts with w-)|wichtig
 content, happy (starts with z-)|zufrieden
 to admit (separable verb)|zugeben
 reliable|zuverlässig
-different, differently, in a different way|anders
+different, differently, in a different way (starts with a-)|anders
 excited (starts with a-)|aufgeregt
 definite, definitely, certain, certainly (starts with b-)|bestimmt
 to need (starts with "br-")|brauchen
@@ -111,7 +111,7 @@ the risks|die Risiken
 for (a period of time), since|seit
 to get divorced (reflexive)|sich scheiden lassen
 to have a sense of humour|einen Sinn für Humor haben
-the stability|die Stabilität
+the stability (starts with S-)|die Stabilität
 the argument|der Streit(e)
 to look for, to search|suchen
 to separate (reflexive)|sich trennen
@@ -128,13 +128,13 @@ to try out (starts with e-)|erproben
 shared together, in common|gemeinsam
 social|gesellschaftlich
 the household|der Haushalt(e)
-in no way, the phrase "no way"|keineswegs
+in no way, the phrase "no way" (starts with k-)|keineswegs
 childless|kinderlos
 necessary (starts wtih "nö-")|nötig
 in public|öffentlich
 the couple|das Paar(e)
 the recipe|das Rezept(e)
-the material, subject matter|der Stoff(e)
+the material, subject matter (content) (starts with S-)|der Stoff(e)
 the dance floor|die Tanzfläche(n)
 usual (starts with ü-)|üblich
 to lose|verlieren
@@ -144,4 +144,4 @@ the reality (starts with W-)|die Wirklichkeit(en)
 the period of time, timeframe|der Zeitraum(¨e)
 to hesitate (starts with z-)|zögern
 the future (has "die")|die Zukunft
-to stay together|zusammenbleiben
+to stay together (separable verb)|zusammenbleiben
